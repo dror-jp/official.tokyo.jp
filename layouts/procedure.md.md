@@ -1,7 +1,7 @@
 # {{ .Title }}{{ with .Params.ja_term }}（{{ . }}）{{ end }}
 
 > Source: {{ .Permalink }} — official.tokyo.jp, an independent, non-government guide.
-> {{ i18n "lastVerified" }}: {{ .Params.last_verified }}. If an official page differs from this page, the official page is correct.
+> {{ i18n "lastVerified" }}: {{ .Params.last_verified }}. If an official page differs from this page, the official page is correct.{{ partial "md-ai-note.html" . }}
 
 {{ .Params.summary }}
 

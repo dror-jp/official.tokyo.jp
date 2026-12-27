@@ -1,7 +1,7 @@
 {{ $w := index hugo.Data.wards .Params.ward }}# {{ $w.name_en }}（{{ $w.name_local }}）
 
 > Source: {{ .Permalink }} — official.tokyo.jp, an independent, non-government guide.
-> {{ i18n "lastVerified" }}: {{ $w.last_verified }}. If an official page differs from this page, the official page is correct.
+> {{ i18n "lastVerified" }}: {{ $w.last_verified }}. If an official page differs from this page, the official page is correct.{{ partial "md-ai-note.html" . }}
 
 ## {{ i18n "officialSite" }}
 

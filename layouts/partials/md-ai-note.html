@@ -1,0 +1,4 @@
+{{- /* Same notice as .ai-note in baseof.html, as one more line of the Markdown header quote. */ -}}
+{{- if in site.Params.tier2 site.Language.Lang }}
+> {{ i18n "aiTranslated" }}{{ with .Params.translated }} ({{ . }}){{ end }}{{ range .AllTranslations }}{{ if eq .Language.Lang "en" }} English: {{ .Permalink }}index.md{{ end }}{{ end }}
+{{- end -}}
