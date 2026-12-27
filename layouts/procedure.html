@@ -1,28 +1,40 @@
 {{ define "main" }}
 {{ $p := .Params }}
-<div class="container">
+<div class="page-top"><div class="container">
   <p class="crumb"><a href="{{ "/" | relLangURL }}">{{ i18n "backToHome" }}</a> / <a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a> /</p>
   <div class="page-head">
     <h1>{{ .Title }}{{ with $p.ja_term }} <span class="ja-term">{{ . }}</span>{{ end }}</h1>
     <p class="summary">{{ $p.summary }}</p>
     {{ if or $p.deadline $p.cost $p.place }}
-    <div class="facts-row">
-      {{ with $p.deadline }}<span class="fact-chip"><b>{{ i18n "deadlineLabel" }}</b> {{ . }}</span>{{ end }}
-      {{ with $p.cost }}<span class="fact-chip"><b>{{ i18n "costLabel" }}</b> {{ . }}</span>{{ end }}
-      {{ with $p.place }}<span class="fact-chip"><b>{{ i18n "placeLabel" }}</b> {{ . }}</span>{{ end }}
-    </div>
+    <dl class="facts">
+      {{ with $p.deadline }}<div><dt>{{ i18n "deadlineLabel" }}</dt><dd>{{ . }}</dd></div>{{ end }}
+      {{ with $p.cost }}<div><dt>{{ i18n "costLabel" }}</dt><dd>{{ . }}</dd></div>{{ end }}
+      {{ with $p.place }}<div><dt>{{ i18n "placeLabel" }}</dt><dd>{{ . }}</dd></div>{{ end }}
+    </dl>
     {{ end }}
-    <p class="pill-verified">{{ i18n "lastVerified" }} {{ $p.last_verified }}</p>
+    {{ partial "verified.html" $p.last_verified }}
   </div>
+</div></div>
+<div class="container">
+  <nav class="toc" aria-label="{{ i18n "onThisPage" }}">
+    <ul>
+      <li><a href="#who">{{ i18n "whoNeeds" }}</a></li>
+      <li><a href="#steps">{{ i18n "steps" }}</a></li>
+      {{ if $p.bring }}<li><a href="#bring">{{ i18n "whatToBring" }}</a></li>{{ end }}
+      {{ if eq $p.where_scope "ward" }}<li><a href="#where">{{ i18n "whereToGo" }}</a></li>{{ end }}
+      <li><a href="#official-links">{{ i18n "officialLinks" }}</a></li>
+      {{ if $p.faq }}<li><a href="#faq">{{ i18n "commonQuestions" }}</a></li>{{ end }}
+    </ul>
+  </nav>
 
   {{ partial "phone-cards.html" (dict "numbers" $p.numbers) }}
 
-  <section class="block">
+  <section class="block" id="who">
     <h2>{{ i18n "whoNeeds" }}</h2>
     <p>{{ $p.who }}</p>
   </section>
 
-  <section class="block">
+  <section class="block" id="steps">
     <h2>{{ i18n "steps" }}</h2>
     <ol class="steps">
       {{ range $p.steps }}
@@ -35,7 +47,7 @@
   </section>
 
   {{ with $p.bring }}
-  <section class="block">
+  <section class="block" id="bring">
     <h2>{{ i18n "whatToBring" }}</h2>
     <ul class="bring-list">
       {{ range . }}
@@ -46,8 +58,9 @@
   {{ end }}
 
   {{ if eq $p.where_scope "ward" }}
-  <section class="block">
+  <section class="block" id="where">
     <h2>{{ i18n "whereToGo" }}</h2>
+    <div>
     {{ with $p.where_intro }}<p>{{ . }}</p>{{ end }}
     {{ with $p.counter_phrase }}
     <div class="counter-phrase">
@@ -60,6 +73,7 @@
     <div class="ward-prompt" data-ward-missing hidden>{{ i18n "wardNotListed" }}</div>
     {{ $isMovingIn := eq $p.category "moving-in" }}
     {{ $isJa := in (slice "ja" "zh") site.Language.Lang }}
+    <div class="counter-list">
     {{ range $slug, $w := hugo.Data.wards }}
       {{ if $w.last_verified }}
         <details class="counter-card" data-ward="{{ $slug }}">
@@ -83,17 +97,21 @@
         </details>
       {{ end }}
     {{ end }}
+    </div>
+    </div>
   </section>
   {{ end }}
 
-  <section class="block">
+  <section class="block" id="official-links">
     <h2>{{ i18n "officialLinks" }}</h2>
+    <div>
     <p class="small muted">{{ i18n "sourceNote" }}</p>
     {{ partial "official-links.html" (dict "links" $p.official_links) }}
+    </div>
   </section>
 
   {{ with $p.faq }}
-  <section class="block">
+  <section class="block" id="faq">
     <h2>{{ i18n "commonQuestions" }}</h2>
     <dl class="faq">
       {{ range . }}
@@ -104,10 +122,10 @@
   </section>
   {{ end }}
 
-  {{ .Content }}
+  {{ with .Content }}<div class="content-body">{{ . }}</div>{{ end }}
 
   {{ with $p.next }}
-  <section class="block">
+  <section class="block" id="next">
     <h2>{{ i18n "whatsNext" }}</h2>
     <div class="card-grid">
       {{ range . }}

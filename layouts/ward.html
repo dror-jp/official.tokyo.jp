@@ -1,61 +1,72 @@
 {{ define "main" }}
 {{ $w := index hugo.Data.wards .Params.ward }}
 {{ $isJa := in (slice "ja" "zh") site.Language.Lang }}
-<div class="container">
+<div class="page-top"><div class="container">
   <p class="crumb"><a href="{{ "/" | relLangURL }}">{{ i18n "backToHome" }}</a> / <a href="{{ "/wards/" | relLangURL }}">{{ i18n "yourWard" }}</a> /</p>
   <div class="page-head">
     <h1>{{ if $isJa }}{{ $w.name_local }} <span class="ja-term">{{ $w.name_en }}</span>{{ else }}{{ $w.name_en }} <span class="ja-term">{{ $w.name_local }}</span>{{ end }}</h1>
-    <p class="pill-verified">{{ i18n "lastVerified" }} {{ $w.last_verified }}</p>
+    {{ partial "verified.html" $w.last_verified }}
   </div>
+</div></div>
+<div class="container">
 
-  <div class="ward-facts">
-    <div class="fact-card">
-      <h2>{{ i18n "officialSite" }}</h2>
-      <p><a href="{{ $w.official_en_url }}" rel="noopener">{{ $w.official_en_url }}</a></p>
-      <p><span class="domain-pill">{{ (urls.Parse $w.official_en_url).Host }}</span></p>
-      {{ with $w.official_en_note }}<p class="small muted" lang="en">{{ . }}</p>{{ end }}
+  {{ with $w.foreign_desk }}
+  <section class="block" id="desk">
+    <h2>{{ i18n "foreignDesk" }}</h2>
+    <div>
+      <p class="lead"><strong>{{ .name_en }}</strong><br><span lang="ja">{{ .name_local }}</span></p>
+      <dl class="spec">
+        <div><dt>{{ i18n "addressLabel" }}</dt><dd>{{ .address }}<br><a href="https://www.google.com/maps/search/?api=1&query={{ .address | urlquery }}" rel="noopener">{{ i18n "openInMaps" }}</a></dd></div>
+        <div><dt>{{ i18n "hoursLabel" }}</dt><dd lang="en">{{ .hours }}</dd></div>
+        {{ with .phone }}<div><dt>{{ i18n "phoneLabel" }}</dt><dd><a class="tel" href="tel:{{ replace . "-" "" }}">{{ . }}</a></dd></div>{{ end }}
+        <div><dt>{{ i18n "languagesLabel" }}</dt><dd>
+          <ul class="langs">
+            {{ range .languages }}<li>{{ partial "lang-name.html" . }}</li>{{ end }}
+          </ul>
+          {{ with .languages_note }}<p class="small muted" lang="en">{{ . }}</p>{{ end }}
+        </dd></div>
+        <div><dt>{{ i18n "officialPage" }}</dt><dd><a href="{{ .url }}" rel="noopener">{{ (urls.Parse .url).Host }}</a></dd></div>
+      </dl>
     </div>
+  </section>
+  {{ end }}
 
-    {{ with $w.foreign_desk }}
-    <div class="fact-card">
-      <h2>{{ i18n "foreignDesk" }}</h2>
-      <p><strong>{{ .name_en }}</strong><br><span class="ja-term">{{ .name_local }}</span></p>
-      <p><strong>{{ i18n "addressLabel" }}:</strong> {{ .address }} — <a href="https://www.google.com/maps/search/?api=1&query={{ .address | urlquery }}" rel="noopener">{{ i18n "openInMaps" }}</a></p>
-      <p><strong>{{ i18n "hoursLabel" }}:</strong> <span lang="en">{{ .hours }}</span></p>
-      {{ with .phone }}<p><strong>{{ i18n "phoneLabel" }}:</strong> <a href="tel:{{ replace . "-" "" }}">{{ . }}</a></p>{{ end }}
-      <p><strong>{{ i18n "languagesLabel" }}:</strong></p>
-      <ul class="langs">
-        {{ range .languages }}<li>{{ partial "lang-name.html" . }}</li>{{ end }}
-      </ul>
-      {{ with .languages_note }}<p class="small muted" lang="en">{{ . }}</p>{{ end }}
-      <p><a href="{{ .url }}" rel="noopener">{{ i18n "officialPage" }} <span class="domain-pill">{{ (urls.Parse .url).Host }}</span></a></p>
-    </div>
-    {{ end }}
+  <section class="block" id="office">
+    <h2>{{ i18n "wardOffice" }}</h2>
+    <dl class="spec">
+      <div><dt>{{ i18n "addressLabel" }}</dt><dd>{{ $w.office_address }}<br><a href="https://www.google.com/maps/search/?api=1&query={{ $w.office_address | urlquery }}" rel="noopener">{{ i18n "openInMaps" }}</a></dd></div>
+      {{ with $w.office_hours }}<div><dt>{{ i18n "hoursLabel" }}</dt><dd lang="en">{{ . }}</dd></div>{{ end }}
+      {{ with $w.office_phone }}<div><dt>{{ i18n "phoneLabel" }}</dt><dd><a class="tel" href="tel:{{ replace . "-" "" }}">{{ . }}</a></dd></div>{{ end }}
+    </dl>
+  </section>
 
-    {{ with $w.garbage_guide_url }}
-    <div class="fact-card">
-      <h2>{{ i18n "garbageGuide" }}</h2>
+  {{ with $w.garbage_guide_url }}
+  <section class="block" id="garbage">
+    <h2>{{ i18n "garbageGuide" }}</h2>
+    <div>
       <p><a href="{{ . }}" rel="noopener">{{ $w.garbage_guide_label | default . }}</a> <span class="domain-pill">{{ (urls.Parse .).Host }}</span></p>
-      {{ with $w.garbage_guide_page_url }}<p class="small"><a href="{{ . }}" rel="noopener">{{ i18n "overviewPage" }} <span class="domain-pill">{{ (urls.Parse .).Host }}</span></a></p>{{ end }}
+      {{ with $w.garbage_guide_page_url }}<p><a href="{{ . }}" rel="noopener">{{ i18n "overviewPage" }}</a> <span class="domain-pill">{{ (urls.Parse .).Host }}</span></p>{{ end }}
     </div>
-    {{ end }}
+  </section>
+  {{ end }}
 
-    <div class="fact-card">
-      <h2>{{ i18n "wardOffice" }}</h2>
-      <p>{{ $w.office_address }}</p>
-      {{ with $w.office_phone }}<p><strong>{{ i18n "phoneLabel" }}:</strong> <a href="tel:{{ replace . "-" "" }}">{{ . }}</a></p>{{ end }}
-      {{ with $w.office_hours }}<p class="small muted" lang="en">{{ . }}</p>{{ end }}
-      <p><a href="https://www.google.com/maps/search/?api=1&query={{ $w.office_address | urlquery }}" rel="noopener">{{ i18n "openInMaps" }}</a></p>
+  {{ with $w.moving_in_page_url }}
+  <section class="block" id="moving-in">
+    <h2>{{ i18n "movingInPage" }}</h2>
+    <div>
+      <p><a href="{{ . }}" rel="noopener">{{ . }}</a></p>
+      {{ with $w.moving_in_note }}<p class="muted" lang="en">{{ . }}</p>{{ end }}
     </div>
+  </section>
+  {{ end }}
 
-    {{ with $w.moving_in_page_url }}
-    <div class="fact-card">
-      <h2>{{ i18n "movingInPage" }}</h2>
-      <p><a href="{{ . }}" rel="noopener">{{ . }}</a> <span class="domain-pill">{{ (urls.Parse .).Host }}</span></p>
-      {{ with $w.moving_in_note }}<p class="small muted" lang="en">{{ . }}</p>{{ end }}
+  <section class="block" id="official-site">
+    <h2>{{ i18n "officialSite" }}</h2>
+    <div>
+      <p><a href="{{ $w.official_en_url }}" rel="noopener">{{ $w.official_en_url }}</a></p>
+      {{ with $w.official_en_note }}<p class="muted" lang="en">{{ . }}</p>{{ end }}
     </div>
-    {{ end }}
-  </div>
+  </section>
 
   {{ $procs := where site.RegularPages "Params.where_scope" "ward" }}
   {{ with $procs }}
@@ -72,18 +83,11 @@
   </section>
   {{ end }}
 
-  {{ .Content }}
+  {{ with .Content }}<div class="content-body">{{ . }}</div>{{ end }}
 
   <section class="block other-wards">
     <h2>{{ i18n "otherWards" }}</h2>
-    <ul class="ward-chips">
-      {{ $current := .Params.ward }}
-      {{ range $slug, $data := hugo.Data.wards }}
-        {{ if and (ne $slug $current) $data.last_verified }}
-          <li><a href="{{ printf "/wards/%s/" $slug | relLangURL }}">{{ if $isJa }}{{ $data.name_local }}{{ else }}{{ $data.name_en }} <span class="ja">{{ $data.name_local }}</span>{{ end }}</a></li>
-        {{ end }}
-      {{ end }}
-    </ul>
+    {{ partial "ward-index.html" (dict "current" .Params.ward) }}
   </section>
   {{ partial "print-source.html" (dict "page" . "verified" $w.last_verified) }}
 </div>

@@ -1,4 +1,8 @@
 <header class="site-header">
+  <div class="gov-notice"><div class="container">
+    <span>{{ i18n "footNotGov" }}</span>
+    <a href="{{ "/ja/jichitai/" | relURL }}" lang="ja" hreflang="ja">自治体・学校・支援団体の方へ</a>
+  </div></div>
   <div class="container">
     <a class="brand" href="{{ "/" | relLangURL }}">
       <span class="wordmark">official<span class="tld">.tokyo.jp</span></span>
@@ -7,8 +11,9 @@
     {{ if .IsTranslated }}
     <nav class="lang-nav" aria-label="Languages">
       {{ $names := dict "en" "English" "ja" "やさしい日本語" "zh" "简体中文" "vi" "Tiếng Việt" "ne" "नेपाली" }}
-      {{ range .Translations }}
-        <a class="lang-switch" href="{{ .RelPermalink }}" lang="{{ .Language.Lang }}">{{ index $names .Language.Lang | default .Language.Lang }}</a>
+      {{ $cur := site.Language.Lang }}
+      {{ range .AllTranslations }}
+        <a class="lang-switch" href="{{ .RelPermalink }}" lang="{{ .Language.Lang }}"{{ if eq .Language.Lang $cur }} aria-current="true"{{ end }}>{{ index $names .Language.Lang | default .Language.Lang }}</a>
       {{ end }}
     </nav>
     {{ end }}

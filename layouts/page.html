@@ -1,31 +1,41 @@
 {{ define "main" }}
-<div class="container">
+<div class="page-top"><div class="container">
   <p class="crumb"><a href="{{ "/" | relLangURL }}">{{ i18n "backToHome" }}</a> /{{ if .Parent }}{{ if not .Parent.IsHome }} <a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a> /{{ end }}{{ end }}</p>
   <div class="page-head">
     <h1>{{ .Title }}{{ with .Params.ja_term }} <span class="ja-term">{{ . }}</span>{{ end }}</h1>
     {{ with .Params.summary }}<p class="summary">{{ . }}</p>{{ end }}
-    {{ with .Params.last_verified }}<p class="pill-verified">{{ i18n "lastVerified" }} {{ . }}</p>{{ end }}
+    {{ with .Params.glance }}
+    <dl class="facts">
+      {{ range . }}<div><dt>{{ .label }}</dt><dd>{{ .value }}</dd></div>{{ end }}
+    </dl>
+    {{ end }}
+    {{ with .Params.last_verified }}{{ partial "verified.html" . }}{{ end }}
   </div>
-
+</div></div>
+<div class="container">
   {{ partial "phone-cards.html" (dict "numbers" .Params.numbers) }}
 
-  {{ .Content }}
+  <div class="content-body">{{ .Content }}</div>
 
   {{ if .Params.show_glossary }}
   {{ $lang := site.Language.Lang }}
   <dl class="glossary">
     {{ range hugo.Data.glossary.terms }}
-      <dt><span class="g-ja">{{ .ja_word }}</span> <span class="g-romaji">{{ .romaji }}</span></dt>
-      <dd>{{ index . $lang | default .en }}</dd>
+      <div>
+        <dt><span class="g-ja" lang="ja">{{ .ja_word }}</span> <span class="g-romaji">{{ .romaji }}</span></dt>
+        <dd>{{ index . $lang | default .en }}</dd>
+      </div>
     {{ end }}
   </dl>
   {{ end }}
 
   {{ with .Params.official_links }}
-  <section class="block">
+  <section class="block" id="official-links">
     <h2>{{ i18n "officialLinks" }}</h2>
-    <p class="small muted">{{ i18n "sourceNote" }}</p>
-    {{ partial "official-links.html" (dict "links" .) }}
+    <div>
+      <p class="small muted">{{ i18n "sourceNote" }}</p>
+      {{ partial "official-links.html" (dict "links" .) }}
+    </div>
   </section>
   {{ end }}
 </div>

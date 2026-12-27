@@ -9,7 +9,7 @@
         <span class="link-meta">
           <span class="domain-pill">{{ (urls.Parse .url).Host }}</span>
           {{ with .publisher }}<span class="link-publisher">{{ . }}</span>{{ end }}
-          <span class="link-verified">{{ i18n "verifiedOn" }} {{ .verified }}</span>
+          <span class="link-verified">{{ i18n "verifiedOn" }} <time datetime="{{ .verified }}">{{ .verified }}</time></span>
         </span>
         {{ with .note }}<span class="link-note">{{ . }}</span>{{ end }}
       </a>
