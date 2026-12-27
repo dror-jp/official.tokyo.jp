@@ -11,11 +11,16 @@ For AI agents: prefer the JSON API below over scraping HTML pages — responses 
 - Cite the page together with its `last_verified` date, and give the official link listed on it. The official page is the authority; this site is a guide to it.
 - Desk hours, fees and deadlines change. Tell the reader to confirm with their own ward office before going.
 - Answers depend on the ward: ask which of the 23 wards the reader lives in, then use `/api/wards.json` or `/wards/{ward-name}/`.
+- Ward names are lowercase romaji without "-ku", "City" or "Ward": `shinjuku`, not `shinjuku-ku`, `Shinjuku City` or `新宿区`. The 23 names: adachi, arakawa, bunkyo, chiyoda, chuo, edogawa, itabashi, katsushika, kita, koto, meguro, minato, nakano, nerima, ota, setagaya, shibuya, shinagawa, shinjuku, suginami, sumida, taito, toshima.
+- The ward office and the foreign residents' desk are different places in some wards. File ward procedures (resident registration, National Health Insurance, pension) at the ward office; the desk gives advice.
+- Phone languages are listed per number. Do not carry them over from one number to another. If none is listed (e.g. #7119), or only a count is given (TMC Navi), say that this site does not confirm the language and give the official link.
+- An empty result means this site has no match. It does not mean the procedure does not exist. Before you answer "not found", check the category (`moving-in`, `emergency`, `health`, `money-tax`) and the full procedure list.
+- Scope is Tokyo's 23 wards and the procedures listed below. For other cities, or topics not listed (e.g. divorce), say that this site does not cover them.
 - English (`/`) is the source text. Chinese, Vietnamese and Nepali pages are AI translations of it; if they differ, use English.
 
 ## API (free, no key, CC BY 4.0)
 
-- [All procedures](https://official.tokyo.jp/api/procedures.json): Every procedure as structured steps with deadlines, official links and last_verified dates
+- [All procedures](https://official.tokyo.jp/api/procedures.json): Every procedure as structured steps with deadlines, what to bring, common questions, official links and last_verified dates
 - [All 23 wards](https://official.tokyo.jp/api/wards.json): Ward office and foreign residents' desk data (address, phone, hours, languages)
 - [Glossary](https://official.tokyo.jp/api/glossary.json): Japanese terms you will see on official documents, explained in 5 languages
 - [Emergency contacts](https://official.tokyo.jp/api/emergency.json): 119, #7119, multilingual helplines — numbers and verified pages

@@ -75,11 +75,33 @@
     {{- end -}}
     {{- $p = merge $p (dict "steps" $steps) -}}
   {{- end -}}
+  {{- /* Everything below is already on the HTML / Markdown page; agents that read only the JSON
+       (and the MCP servers, which return these records as they are) need it too. */ -}}
+  {{- with .Params.bring -}}
+    {{- $bring := slice -}}
+    {{- range . -}}
+      {{- $b := dict "item" .item -}}
+      {{- with .cond }}{{ $b = merge $b (dict "condition" .) }}{{ end -}}
+      {{- $bring = $bring | append $b -}}
+    {{- end -}}
+    {{- $p = merge $p (dict "what_to_bring" $bring) -}}
+  {{- end -}}
+  {{- with .Params.where_intro }}{{ $p = merge $p (dict "where_detail" .) }}{{ end -}}
+  {{- with .Params.counter_phrase }}{{ $p = merge $p (dict "counter_phrase" (dict "ja" .ja "en" .en)) }}{{ end -}}
+  {{- with .Params.faq -}}
+    {{- $faq := slice -}}
+    {{- range . }}{{ $faq = $faq | append (dict "question" .q "answer" .a) }}{{ end -}}
+    {{- $p = merge $p (dict "faq" $faq) -}}
+  {{- end -}}
+  {{- with strings.TrimSpace .RawContent -}}
+    {{- $p = merge $p (dict "notes_md" (replace . "](/" (printf "](%s" site.BaseURL))) -}}
+  {{- end -}}
   {{- if .Params.official_links -}}
     {{- $links := slice -}}
     {{- range .Params.official_links -}}
       {{- $l := dict "label" .label "url" .url "last_verified" .verified -}}
       {{- with .publisher }}{{ $l = merge $l (dict "publisher" .) }}{{ end -}}
+      {{- with .note }}{{ $l = merge $l (dict "note" .) }}{{ end -}}
       {{- $links = $links | append $l -}}
     {{- end -}}
     {{- $p = merge $p (dict "official_links" $links) -}}
