@@ -34,4 +34,4 @@ translated: "2026-07-10"
 
 - **Chúng tôi không phải là cơ quan chính phủ.** Trang web này do một công ty độc lập vận hành. [Giới thiệu về chúng tôi](/vi/about/).
 - **Chúng tôi không giải thích chi tiết — chúng tôi chỉ đường.** Mỗi thủ tục được tóm gọn trong 3–5 bước đơn giản, sau đó dẫn tới các trang chính thức thật sự (tên miền lg.jp / go.jp).
-- **Mọi liên kết đều được con người kiểm tra.** Bạn sẽ thấy ngày *Lần kiểm tra gần nhất* trên mỗi trang và mỗi liên kết chính thức.
+- **Mọi liên kết đều được con người kiểm tra.** Bạn sẽ thấy ngày *Lần kiểm tra gần nhất* trên mỗi trang thủ tục và trang quận. Trên trang thủ tục, ngày này cũng được ghi cạnh từng liên kết chính thức.

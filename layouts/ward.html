@@ -59,7 +59,7 @@
 
   {{ $procs := where site.RegularPages "Params.where_scope" "ward" }}
   {{ with $procs }}
-  <section class="block">
+  <section class="block ward-procs">
     <h2>{{ i18n "proceduresHere" }}</h2>
     <div class="card-grid">
       {{ range . }}
@@ -74,7 +74,7 @@
 
   {{ .Content }}
 
-  <section class="block">
+  <section class="block other-wards">
     <h2>{{ i18n "otherWards" }}</h2>
     <ul class="ward-chips">
       {{ $current := .Params.ward }}

@@ -1,7 +1,7 @@
 # official.tokyo.jp — {{ i18n "whatDoYouNeed" }}
 
 > {{ i18n "footNotGov" }}
-> Every official link on this site was opened and checked by a human; the date is shown with each procedure, ward and link. If an official page differs, the official page is correct.
+> Every official link on this site was opened and checked by a human; the date is shown with each procedure and ward, and next to the official links on procedure pages. If an official page differs, the official page is correct.
 
 {{ i18n "heroTagline" }}
 

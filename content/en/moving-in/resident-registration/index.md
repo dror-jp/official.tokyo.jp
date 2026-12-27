@@ -37,8 +37,8 @@ bring:
     cond: "在留カード — or your passport, if the card will be issued later"
   - item: "Documents proving your family relationship, with a Japanese translation"
     cond: "only if you move in together with family members"
-  - item: "National Health Insurance card"
-    cond: "only if you are already enrolled — some wards, including Shinjuku, ask for it"
+  - item: "National Health Insurance eligibility certificate (資格確認書)"
+    cond: "only if you join a household already in NHI and its head of household changes (Shinjuku asks for it) — check with your ward"
 where_scope: "ward"
 where_intro: "Go to the ward office for your NEW address. The residence-card address update happens at the same counter, in the same visit."
 counter_phrase:

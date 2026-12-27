@@ -371,6 +371,8 @@ details.counter-card > summary h3 { display: inline; }
 details.counter-card > :not(summary) { margin-left: 18px; margin-right: 18px; }
 details.counter-card > :last-child { margin-bottom: 14px; }
 
+.ward-prompt { margin-bottom: 10px; }
+
 /* for municipal / school staff */
 .staff-band { background: var(--bg-soft); border-radius: var(--radius); padding: 18px 20px 6px; margin: 32px 0; }
 .staff-band h2 { font-size: 18px; margin: 0 0 6px; }
@@ -380,13 +382,14 @@ pre { background: var(--bg-soft); border-radius: 8px; padding: 12px 16px; font-s
 .print-source { display: none; }
 @media print {
   @page { size: A4; margin: 14mm 16mm; }
-  .site-header, .site-footer, .skip-link, .crumb { display: none; }
+  .ward-picker, .lang-nav, .foot-cols, .site-footer .mission, .skip-link, .crumb { display: none; }
+  .site-header, .site-footer { background: none; padding: 0; margin: 8pt 0 0; }
   .container { max-width: none; padding: 0; }
   .scene-card, .counter-card, .fact-card, .official-links a, .phone-card, .counter-phrase, .steps li {
     break-inside: avoid; border-color: #999;
   }
   h2, h3 { break-after: avoid; }
-  details.counter-card:not([open]) { display: none; }
+  details.counter-card:not([open]), .ward-prompt, .other-wards, .ward-procs, .staff-band { display: none; }
   .official-links a::after { content: " (" attr(href) ")"; font-size: 11px; color: #555; word-break: break-all; }
   body { font-size: 13px; }
   a { color: #000; }

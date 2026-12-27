@@ -132,7 +132,7 @@ officialPage:
 overviewPage:
   other: "くわしいページ"
 moreCount:
-  other: "ほか {{ . }}"
+  other: "ほか {{ . }}の ことば"
 wardsCoverage:
   other: "23区 ぜんぶ あります。区のページに、確認した日付が 書いてあります。"
 metaTagline:
