@@ -1,11 +1,12 @@
 {{- /* Structured data. Site-wide: WebSite + Organization (publisher = DroR Corporation).
      Procedure pages: HowTo (+ FAQPage when faq is present).
      Ward pages: AboutPage referencing the ward office as GovernmentOffice. */ -}}
+{{- $license := "https://creativecommons.org/licenses/by/4.0/" -}}
 {{- $org := dict
       "@type" "Organization"
       "name" site.Params.operatorName
       "url" site.Params.operatorUrl
-      "sameAs" (slice site.Params.operatorUrl)
+      "alternateName" "株式会社DroR"
 -}}
 {{- $website := dict
       "@context" "https://schema.org"
@@ -14,14 +15,31 @@
       "url" site.BaseURL
       "description" "Independent, non-government navigation site linking foreign residents of Tokyo to official sources for life procedures."
       "inLanguage" site.Language.Locale
+      "license" $license
       "publisher" $org
 -}}
 <script type="application/ld+json">{{ $website | jsonify | safeJS }}</script>
+{{- if not .IsHome -}}
+  {{- $chain := slice . -}}
+  {{- range .Ancestors }}{{ $chain = $chain | append . }}{{ end -}}
+  {{- $items := slice -}}
+  {{- range $i, $p := collections.Reverse $chain -}}
+    {{- $items = $items | append (dict
+          "@type" "ListItem"
+          "position" (add $i 1)
+          "name" (cond $p.IsHome site.Title $p.Title)
+          "item" $p.Permalink) -}}
+  {{- end -}}
+  {{- $crumbs := dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items -}}
+  <script type="application/ld+json">{{ $crumbs | jsonify | safeJS }}</script>
+{{- end -}}
 {{- if eq .Params.layout "procedure" -}}
   {{- $steps := slice -}}
   {{- range $i, $s := .Params.steps -}}
     {{- $steps = $steps | append (dict "@type" "HowToStep" "position" (add $i 1) "name" $s.title "text" $s.text) -}}
   {{- end -}}
+  {{- $based := slice -}}
+  {{- range .Params.official_links }}{{ $based = $based | append (dict "@type" "WebPage" "name" .label "url" .url "publisher" (dict "@type" "Organization" "name" .publisher)) }}{{ end -}}
   {{- $howto := dict
         "@context" "https://schema.org"
         "@type" "HowTo"
@@ -30,7 +48,12 @@
         "inLanguage" site.Language.Locale
         "step" $steps
         "dateModified" .Params.last_verified
+        "url" .Permalink
+        "publisher" $org
+        "license" $license
+        "isAccessibleForFree" true
   -}}
+  {{- with $based }}{{ $howto = merge $howto (dict "isBasedOn" .) }}{{ end -}}
   <script type="application/ld+json">{{ $howto | jsonify | safeJS }}</script>
   {{- with .Params.faq -}}
     {{- $qs := slice -}}
@@ -61,4 +84,30 @@
     -}}
     <script type="application/ld+json">{{ $page | jsonify | safeJS }}</script>
   {{- end -}}
+{{- end -}}
+{{- if strings.HasSuffix .RelPermalink "/data/" -}}
+  {{- $dates := slice -}}
+  {{- range hugo.Data.wards }}{{ with .last_verified }}{{ $dates = $dates | append . }}{{ end }}{{ end -}}
+  {{- range where site.RegularPages "Params.layout" "procedure" }}{{ with .Params.last_verified }}{{ $dates = $dates | append . }}{{ end }}{{ end -}}
+  {{- $dist := slice -}}
+  {{- range slice "procedures" "wards" "glossary" "emergency" -}}
+    {{- $dist = $dist | append (dict "@type" "DataDownload" "name" . "encodingFormat" "application/json" "contentUrl" (printf "%sapi/%s.json" site.BaseURL .)) -}}
+  {{- end -}}
+  {{- $dataset := dict
+        "@context" "https://schema.org"
+        "@type" "Dataset"
+        "name" "official.tokyo.jp — Tokyo life procedures and ward offices for foreign residents"
+        "description" "Structured steps for life procedures in Tokyo, and the ward office and foreign residents' desk of all 23 wards. Each record carries the date it was last checked and links to the official pages. Published by a private company; not government data."
+        "url" .Permalink
+        "inLanguage" "en"
+        "dateModified" (index (sort $dates "value" "desc") 0)
+        "creator" $org
+        "publisher" $org
+        "license" $license
+        "isAccessibleForFree" true
+        "spatialCoverage" "Tokyo, Japan"
+        "keywords" (slice "Tokyo" "foreign residents" "ward office" "resident registration" "multicultural coexistence" "多文化共生")
+        "distribution" $dist
+  -}}
+  <script type="application/ld+json">{{ $dataset | jsonify | safeJS }}</script>
 {{- end -}}

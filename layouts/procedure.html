@@ -59,27 +59,28 @@
     <div class="ward-prompt" data-ward-prompt>{{ i18n "noWardSelected" }}</div>
     <div class="ward-prompt" data-ward-missing hidden>{{ i18n "wardNotListed" }}</div>
     {{ $isMovingIn := eq $p.category "moving-in" }}
+    {{ $isJa := in (slice "ja" "zh") site.Language.Lang }}
     {{ range $slug, $w := hugo.Data.wards }}
       {{ if $w.last_verified }}
-        <div class="counter-card" data-ward="{{ $slug }}">
-          <h3>{{ $w.name_en }} <span class="ja-term">{{ $w.name_local }}</span></h3>
+        <details class="counter-card" data-ward="{{ $slug }}">
+          <summary><h3>{{ if $isJa }}{{ $w.name_local }} <span class="ja-term">{{ $w.name_en }}</span>{{ else }}{{ $w.name_en }} <span class="ja-term">{{ $w.name_local }}</span>{{ end }}</h3></summary>
           <dl>
             <dt>{{ i18n "addressLabel" }}</dt>
             <dd>{{ $w.office_address }} — <a href="https://www.google.com/maps/search/?api=1&query={{ $w.office_address | urlquery }}" rel="noopener">{{ i18n "openInMaps" }}</a></dd>
-            {{ with $w.office_hours }}<dt>{{ i18n "hoursLabel" }}</dt><dd>{{ . }}</dd>{{ end }}
+            {{ with $w.office_hours }}<dt>{{ i18n "hoursLabel" }}</dt><dd lang="en">{{ . }}</dd>{{ end }}
             {{ with $w.office_phone }}<dt>{{ i18n "phoneLabel" }}</dt><dd><a href="tel:{{ replace . "-" "" }}">{{ . }}</a></dd>{{ end }}
           </dl>
-          {{ if $isMovingIn }}{{ with $w.moving_in_note }}<p class="small muted">{{ . }}</p>{{ end }}{{ end }}
+          {{ if $isMovingIn }}{{ with $w.moving_in_note }}<p class="small muted" lang="en">{{ . }}</p>{{ end }}{{ end }}
           {{ with $w.foreign_desk }}
           <p class="desk-help"><strong>{{ i18n "helpInLanguage" }}:</strong>
-            {{ delimit (first 4 .languages) ", " }}{{ if gt (len .languages) 4 }} +{{ sub (len .languages) 4 }} more{{ end }}{{ with .phone }} — <a href="tel:{{ replace . "-" "" }}">{{ . }}</a>{{ end }}</p>
+            {{ range $i, $l := first 4 .languages }}{{ if $i }}, {{ end }}{{ partial "lang-name.html" $l }}{{ end }}{{ if gt (len .languages) 4 }} {{ i18n "moreCount" (sub (len .languages) 4) }}{{ end }}{{ with .phone }} — <a href="tel:{{ replace . "-" "" }}">{{ . }}</a>{{ end }}</p>
           {{ end }}
           {{ if $isMovingIn }}{{ with $w.moving_in_page_url }}
           <p><a href="{{ . }}" rel="noopener">{{ i18n "movingInPage" }} <span class="domain-pill">{{ (urls.Parse .).Host }}</span></a></p>
           {{ end }}{{ end }}
           {{ $wname := $w.name_en }}{{ if in (slice "ja" "zh") site.Language.Lang }}{{ $wname = $w.name_local }}{{ end }}
           <p class="small"><a href="{{ printf "/wards/%s/" $slug | relLangURL }}">{{ i18n "moreAbout" }} {{ $wname }} →</a></p>
-        </div>
+        </details>
       {{ end }}
     {{ end }}
   </section>
@@ -118,5 +119,6 @@
     </div>
   </section>
   {{ end }}
+  {{ partial "print-source.html" (dict "page" . "verified" $p.last_verified) }}
 </div>
 {{ end }}

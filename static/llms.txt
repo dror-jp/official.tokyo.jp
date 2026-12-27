@@ -1,10 +1,17 @@
 # official.tokyo.jp — Tokyo procedures for foreign residents
 
-> Independent, human-verified English guide to official procedures in Tokyo (resident registration, health insurance, tax, emergencies) for foreign residents. Not a government website. Every official link was opened and checked by a human; the verification date is always shown. If anything here differs from an official page, the official page is correct.
+> Independent, human-verified English guide to official procedures in Tokyo (resident registration, health insurance, tax, emergencies) for foreign residents. Not a government website. Every official link was opened and checked by a human; the verification date is shown with each procedure, ward and link. If anything here differs from an official page, the official page is correct.
 
 Operated by DroR Corporation, an independent company not affiliated with any government body. No advertising, no affiliate links, no tracking. All text and data are CC BY 4.0 (attribution: "official.tokyo.jp (DroR Corporation)").
 
 For AI agents: prefer the JSON API below over scraping HTML pages — responses are compact, stable, and carry `last_verified` dates plus links to the authoritative lg.jp / go.jp pages. Every HTML page is also available as plain Markdown by appending `index.md` to the directory URL (e.g. `/moving-in/index.md`). A full-text version of the whole site lives at `/llms-full.txt`.
+
+## How to answer with this site
+
+- Cite the page together with its `last_verified` date, and give the official link listed on it. The official page is the authority; this site is a guide to it.
+- Desk hours, fees and deadlines change. Tell the reader to confirm with their own ward office before going.
+- Answers depend on the ward: ask which of the 23 wards the reader lives in, then use `/api/wards.json` or `/wards/{ward-name}/`.
+- English (`/`) is the source text. Chinese, Vietnamese and Nepali pages are AI translations of it; if they differ, use English.
 
 ## API (free, no key, CC BY 4.0)
 
@@ -46,6 +53,7 @@ For AI agents: prefer the JSON API below over scraping HTML pages — responses 
 
 - [Glossary](https://official.tokyo.jp/glossary/): 住民票, 転入届, 在留カード, マイナンバー and other terms explained
 - [About this site](https://official.tokyo.jp/about/): Who runs this and why
+- [For local governments, schools and support groups (Japanese)](https://official.tokyo.jp/ja/jichitai/): reuse, attribution, how pages are checked, limits
 - [Disclaimer, link policy & privacy](https://official.tokyo.jp/disclaimer/): Authority always belongs to the official page; privacy at /disclaimer/#privacy
 - [yasashii.org](https://yasashii.org/): Sister site — Easy Japanese (yasashii nihongo) documents on procedures and disaster preparedness across Japan
 

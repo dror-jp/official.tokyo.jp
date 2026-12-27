@@ -1,0 +1,3 @@
+{{- /* "Nepali (Mon)" -> "नेपाली Nepali (Mon)". Usage: {{ partial "lang-name.html" "Nepali" }} */ -}}
+{{- $base := . | replaceRE ` \((Mon|Tue|Wed|Thu|Fri|Sat|Sun)\)$` "" -}}
+{{- with index hugo.Data.languages $base }}<bdi>{{ . }}</bdi> {{ end }}<span lang="en">{{ . }}</span>

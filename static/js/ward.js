@@ -23,6 +23,7 @@
     blocks.forEach(function (el) {
       var show = !ward || el.getAttribute("data-ward") === ward;
       el.hidden = !show;
+      if (el.tagName === "DETAILS") el.open = !!ward && show;
       if (ward && show) matched = true;
     });
     var prompt = document.querySelector("[data-ward-prompt]");
