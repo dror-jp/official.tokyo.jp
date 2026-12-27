@@ -22,10 +22,11 @@ translated: "2026-11-10"
 
 我们绝不链接到信息聚合网站、联盟营销网站或依赖广告收入的指南网站。每个链接在发布前都经过人工核实；无法核实的内容不会发布。
 
-## 我们的数据
+## 文字和数据的使用 {#reuse}
 
-本网站上的各区结构化数据（[/api/wards.json](/api/wards.json)）依据 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 协议开放使用。
-署名方式：*official.tokyo.jp（DroR株式会社）*。
+本网站的文字和数据依据 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 协议开放使用。区役所、学校和支援团体可以自由复制、印刷和改编，无需事先许可。
+转载或改编时，请署名 *official.tokyo.jp (DroR Corporation)*，注明 CC BY 4.0，如有改动请说明。
+我们所链接的官方页面不在此范围内。
 
 ## 隐私 {#privacy}
 

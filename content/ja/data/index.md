@@ -55,6 +55,6 @@ JSONも Markdown版も HTMLページも、ぜんぶ **同じ原稿から** 自�
 
 ## ライセンス
 
-データ: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（出典: official.tokyo.jp (DroR Corporation)）。
+文章とデータ: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（出典: official.tokyo.jp (DroR Corporation)）。
 コード: [MIT・GitHubで公開](https://github.com/dror-jp/official.tokyo.jp)。
 データの形は 東京専用に していません。ほかの街で 同じものを作りたい人を 歓迎します。

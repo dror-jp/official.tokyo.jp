@@ -7,7 +7,7 @@ then links you to the genuine official source (lg.jp / go.jp domains) — with t
 human last verified every link.
 
 > This is not a government website. We link to official sources.
-> Run by [DroR Corporation](https://dror.co.jp) (株式会社DroR) as a non-commercial,
+> Run by [DroR Corporation](https://dror.co.jp) (株式会社DroR) as a
 > public-interest project. No ads, no tracking.
 
 ## For AI agents
@@ -72,5 +72,5 @@ project's main operational risk, and the "Last verified" promise depends on it.
 ## License
 
 - Code (templates, styles, scripts): [MIT](LICENSE)
-- Ward data (`data/wards.yaml`, `/api/wards.json`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- Site text content: © DroR Corporation
+- Text and data (`content/`, `data/`, `i18n/`, `static/llms.txt`, the generated `/api/*.json`, `/llms-full.txt` and Markdown mirrors): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/),
+  attribution *official.tokyo.jp (DroR Corporation)*

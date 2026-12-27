@@ -24,7 +24,7 @@ last_verified: "2026-07-10"
 ## だれが 作っているか
 
 **[株式会社DroR](https://dror.co.jp)**（DroR Corporation）という 日本の会社が、
-お金をもらわない 公益のプロジェクトとして 運営しています。
+みんなの役に立つこと（公益）を 目的に 運営しています。
 編集責任者: **中森将也**
 
 ## なぜ 会社が無料でやるのか
@@ -43,7 +43,7 @@ last_verified: "2026-07-10"
 もらえたら、それが唯一の見返りです。お金は 一切もらいません:
 
 - 広告なし。アフィリエイトなし。トラッキング（追跡）なし。
-- 区のデータは だれでも自由に使えます: [/api/wards.json](/api/wards.json)（CC BY 4.0）
+- 文章とデータは だれでも自由に使えます（CC BY 4.0）: [使い方](/ja/disclaimer/#reuse)、[/api/wards.json](/api/wards.json)
 - サイトの中身は すべて公開しています: [GitHub](https://github.com/dror-jp/official.tokyo.jp)
 
 ## まちがいを見つけたら

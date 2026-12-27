@@ -61,7 +61,7 @@ if a page is corrected, the API is corrected in the same moment.
 
 ## License
 
-Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — attribution
+Text and data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — attribution
 *official.tokyo.jp (DroR Corporation)*. Code:
 [MIT, open source on GitHub](https://github.com/dror-jp/official.tokyo.jp).
 The data structure is deliberately not Tokyo-specific — if you want to build this

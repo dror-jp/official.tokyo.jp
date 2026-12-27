@@ -57,7 +57,7 @@ Khi một trang được sửa, dữ liệu cũng được sửa cùng lúc.
 
 ## Giấy phép
 
-Dữ liệu: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — ghi nguồn
+Nội dung và dữ liệu: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — ghi nguồn
 *official.tokyo.jp (DroR Corporation)*. Mã nguồn:
 [MIT, mở trên GitHub](https://github.com/dror-jp/official.tokyo.jp).
 Cấu trúc dữ liệu cố ý không dành riêng cho Tokyo — hoan nghênh các thành phố khác sao chép (fork).

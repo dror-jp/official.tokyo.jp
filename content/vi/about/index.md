@@ -28,7 +28,7 @@ cậy — chúng tôi chỉ là biển chỉ đường.
 ## Ai vận hành trang web này
 
 Trang web này do **[Công ty DroR](https://dror.co.jp)** (株式会社DroR) — một công ty
-Nhật Bản độc lập — vận hành, như một dự án phi lợi nhuận vì lợi ích công cộng.
+Nhật Bản độc lập — vận hành, như một dự án vì lợi ích công cộng.
 Người phụ trách biên tập: **Masaya Nakamori**.
 
 ## Vì sao một công ty lại làm việc này miễn phí
@@ -51,8 +51,8 @@ bạn tin tưởng vào cách chúng tôi làm việc, thì đó là điều duy
 Không có gì ở đây được thương mại hóa:
 
 - Không quảng cáo, không liên kết tiếp thị liên kết (affiliate), không theo dõi người dùng.
-- Dữ liệu về các quận của chúng tôi được cung cấp miễn phí cho bất kỳ ai sử dụng lại:
-  [/api/wards.json](/api/wards.json), theo giấy phép CC BY 4.0.
+- Nội dung văn bản và dữ liệu của chúng tôi được cung cấp miễn phí cho bất kỳ ai sử dụng lại theo giấy phép CC BY 4.0:
+  [cách sử dụng](/vi/disclaimer/#reuse), [/api/wards.json](/api/wards.json).
 - Toàn bộ trang web là mã nguồn mở:
   [github.com/dror-jp/official.tokyo.jp](https://github.com/dror-jp/official.tokyo.jp).
 

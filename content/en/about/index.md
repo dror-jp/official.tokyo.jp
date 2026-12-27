@@ -26,7 +26,7 @@ we are the signpost.
 ## Who runs it
 
 This site is run by **[DroR Corporation](https://dror.co.jp)** (株式会社DroR), an independent
-Japanese company, as a non-commercial public-interest project.
+Japanese company, as a public-interest project.
 Editor: **Masaya Nakamori**.
 
 ## Why a company does this for free
@@ -47,7 +47,7 @@ way this site is made — verified by a human, dated, open — earns your trust 
 work, that is the only return we get. Nothing here is monetized:
 
 - No advertising, no affiliate links, no tracking.
-- Our ward data is free for anyone to reuse: [/api/wards.json](/api/wards.json), CC BY 4.0.
+- Our text and data are free for anyone to reuse under CC BY 4.0: [how to reuse](/disclaimer/#reuse), [/api/wards.json](/api/wards.json).
 - The whole site is open source: [github.com/dror-jp/official.tokyo.jp](https://github.com/dror-jp/official.tokyo.jp).
 
 ## If something is wrong
