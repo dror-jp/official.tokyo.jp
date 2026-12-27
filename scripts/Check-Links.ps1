@@ -13,18 +13,19 @@ $ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like
 # Collect URLs from data files and content front matter
 $files = @(Get-ChildItem "$root\data" -Filter *.yaml) + @(Get-ChildItem "$root\content" -Recurse -Filter *.md)
 $urls = foreach ($f in $files) {
-    [regex]::Matches((Get-Content $f.FullName -Raw), 'https?://[^\s"''<>\)\]]+') | ForEach-Object { $_.Value.TrimEnd('.', ',') }
+    [regex]::Matches((Get-Content $f.FullName -Raw), 'https?://[^\s"''<>\)\]`]+') | ForEach-Object { $_.Value.TrimEnd('.', ',') }
 }
 $urls = $urls | Where-Object {
     $_ -notmatch '^https://www\.google\.com/maps' -and   # constructed map links
     $_ -notmatch '^https://official\.tokyo\.jp' -and      # self
+    $_ -notmatch '^https://mcp\.official\.tokyo\.jp/' -and   # own MCP endpoint (answers POST only)
     $_ -notmatch 'creativecommons\.org'                   # license boilerplate
 } | Sort-Object -Unique
 
 # Sites that block datacenter IPs (403 from CI runners, fine from residential
 # connections). A 403 from these is a warning, not a failure — but any other
 # error still fails, so we don't go blind to real link rot there.
-$botBlockedHosts = @("www.tepco.co.jp", "www.npmjs.com")
+$botBlockedHosts = @("www.tepco.co.jp", "www.npmjs.com", "www.kojinbango-card.go.jp")
 
 Write-Output "Checking $($urls.Count) unique external URLs..."
 $failed = @()
