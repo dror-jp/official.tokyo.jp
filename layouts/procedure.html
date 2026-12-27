@@ -3,7 +3,7 @@
 <div class="page-top"><div class="container">
   <p class="crumb"><a href="{{ "/" | relLangURL }}">{{ i18n "backToHome" }}</a> / <a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a> /</p>
   <div class="page-head">
-    <h1>{{ .Title }}{{ with $p.ja_term }} <span class="ja-term">{{ . }}</span>{{ end }}</h1>
+    <h1>{{ .Title }}{{ with $p.ja_term }} <span class="ja-term" lang="ja">{{ . }}</span>{{ end }}</h1>
     <p class="summary">{{ $p.summary }}</p>
     {{ if or $p.deadline $p.cost $p.place }}
     <dl class="facts">
@@ -130,7 +130,7 @@
     <div class="card-grid">
       {{ range . }}
         <a class="scene-card" href="{{ .url | relURL }}">
-          <h3>{{ .title }}{{ with .ja_term }} <span class="ja-term">{{ . }}</span>{{ end }}</h3>
+          <h3>{{ .title }}{{ with .ja_term }} <span class="ja-term" lang="ja">{{ . }}</span>{{ end }}</h3>
           <p>{{ .desc }}</p>
         </a>
       {{ end }}

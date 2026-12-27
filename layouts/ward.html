@@ -75,7 +75,7 @@
     <div class="card-grid">
       {{ range . }}
         <a class="scene-card" href="{{ .RelPermalink }}">
-          <h3>{{ .Title }}{{ with .Params.ja_term }} <span class="ja-term">{{ . }}</span>{{ end }}</h3>
+          <h3>{{ .Title }}{{ with .Params.ja_term }} <span class="ja-term" lang="ja">{{ . }}</span>{{ end }}</h3>
           <p>{{ .Params.summary }}</p>
         </a>
       {{ end }}

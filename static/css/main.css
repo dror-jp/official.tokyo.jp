@@ -56,7 +56,7 @@ p { margin: 0 0 14px; }
 .small { font-size: 15px; }
 
 /* Japanese term shown next to English titles */
-.ja-term { font-size: 0.72em; font-weight: 400; color: var(--muted); letter-spacing: 0; }
+.ja-term { font-size: max(0.72em, 15px); font-weight: 400; color: var(--muted); letter-spacing: 0; }
 h1 .ja-term { font-size: 0.52em; margin-left: 6px; white-space: nowrap; }
 
 /* ---------- header ---------- */
@@ -96,9 +96,9 @@ h1 .ja-term { font-size: 0.52em; margin-left: 6px; white-space: nowrap; }
 }
 @media (max-width: 480px) {
   .site-header > .container { gap: 6px 12px; }
-  .brand { flex: 1 1 130px; }
-  .ward-picker { flex: 0 1 178px; }
-  .ward-picker select { width: 100%; }
+  .brand { flex: 1 1 120px; }
+  .ward-picker { flex: 0 1 206px; }
+  .ward-picker select { width: 100%; padding: 8px 2px 8px 8px; }
   .lang-nav { justify-content: space-between; gap: 0 8px; }
   .lang-switch { font-size: 14px; }
 }
@@ -155,6 +155,7 @@ h1 .ja-term { font-size: 0.52em; margin-left: 6px; white-space: nowrap; }
 .content-body { padding: 8px 0 32px; }
 .content-body h2 { margin-top: 28px; padding-top: 28px; border-top: 1px solid var(--line); }
 .content-body > h2:first-child { margin-top: 0; }
+.content-body > :first-child:not(h2) { margin-top: 24px; }
 .page-top + .container > .content-body:first-child > h2:first-child { border-top: 0; }
 .content-body ul, .content-body ol { padding-left: 1.3em; margin: 0 0 14px; }
 .content-body li { margin-bottom: 8px; }
@@ -323,13 +324,15 @@ code { font-family: ui-monospace, "SF Mono", Consolas, monospace; font-size: 0.9
 p code, li code { background: var(--bg-soft); padding: 1px 5px; }
 pre { background: var(--bg-soft); padding: 14px 18px; margin: 0 0 16px; font-size: 15px; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; }
 
+pre code { font-size: 1em; }
+
 /* ---------- footer ---------- */
 .site-footer { margin-top: 48px; background: var(--bg-soft); border-top: 1px solid var(--line); padding: 36px 0 48px; font-size: 15px; }
 .site-footer .not-gov { font-weight: 700; font-size: 18px; margin-bottom: 4px; }
 .site-footer .small { color: var(--muted); }
 .foot-cols { display: grid; gap: 28px var(--gap); margin: 28px 0; }
 @media (min-width: 760px) { .foot-cols { grid-template-columns: 1fr 1.6fr 1.6fr; } }
-.foot-cols h3 { margin: 0 0 6px; font-size: 15px; font-weight: 700; }
+.foot-cols h2 { margin: 0 0 6px; font-size: 15px; font-weight: 700; }
 .foot-cols ul { list-style: none; padding: 0; margin: 0; }
 .foot-cols a { display: inline-block; padding: 4px 0; }
 
