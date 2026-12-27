@@ -1,6 +1,6 @@
 # official.tokyo.jp — full text for LLMs
 # Independent, human-verified guide to official procedures in Tokyo for foreign residents.
-# NOT a government website. Operated by DroR Corporation (https://dror.co.jp), non-commercial.
+# NOT a government website. Operated by DroR Corporation (https://dror.co.jp) as a public-interest project.
 # If anything here differs from an official page, the official page is correct.
 # License: CC BY 4.0 — attribution: official.tokyo.jp (DroR Corporation)
 # Generated: {{ now.Format "2006-01-02" }} (built from the same source as the HTML site — never hand-synced)

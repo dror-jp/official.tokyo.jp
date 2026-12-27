@@ -38,12 +38,14 @@ Chúng tôi không bao giờ liên kết đến các trang tổng hợp, trang t
 người thật kiểm tra trước khi được đăng; những gì chúng tôi không thể xác minh sẽ không
 được đăng.
 
-## Dữ liệu của chúng tôi
+## Sử dụng lại nội dung và dữ liệu {#reuse}
 
-Dữ liệu có cấu trúc về các quận trên trang web này
-([/api/wards.json](/api/wards.json)) được cung cấp theo giấy phép
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-Ghi công: *official.tokyo.jp (DroR Corporation)*.
+Nội dung văn bản và dữ liệu trên trang web này được cung cấp theo giấy phép
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Văn phòng quận, trường học và
+các nhóm hỗ trợ có thể sao chép, in và chỉnh sửa mà không cần xin phép.
+Khi sử dụng lại, vui lòng ghi công *official.tokyo.jp (DroR Corporation)*, ghi rõ giấy phép
+CC BY 4.0 và cho biết nếu bạn đã thay đổi.
+Giấy phép này không áp dụng cho các trang chính thức mà chúng tôi dẫn liên kết đến.
 
 ## Quyền riêng tư {#privacy}
 

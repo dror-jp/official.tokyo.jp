@@ -32,11 +32,14 @@ We never link to aggregator sites, affiliate sites, or advertising-supported gui
 Every link is verified by a human before it is published; anything we could not verify
 is not published.
 
-## Our data
+## Reusing our text and data {#reuse}
 
-The structured ward data on this site ([/api/wards.json](/api/wards.json)) is available
-under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-Attribution: *official.tokyo.jp (DroR Corporation)*.
+The text and data on this site are available under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Ward offices, schools and support
+groups are welcome to copy, print and adapt them; no permission is needed.
+When you reuse them, credit *official.tokyo.jp (DroR Corporation)*, note that the licence is
+CC BY 4.0, and say if you changed anything.
+This does not cover the official pages we link to.
 
 ## Privacy {#privacy}
 

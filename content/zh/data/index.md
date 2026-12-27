@@ -55,6 +55,6 @@ JSON、Markdown版和HTML页面全部在构建时**由同一份原稿**自动生
 
 ## 许可
 
-数据: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（署名: official.tokyo.jp (DroR Corporation)）。
+文字和数据: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（署名: official.tokyo.jp (DroR Corporation)）。
 代码: [MIT，GitHub开源](https://github.com/dror-jp/official.tokyo.jp)。
 数据结构特意没有做成东京专用——欢迎其他城市复制（fork）这套机制。

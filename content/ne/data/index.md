@@ -56,7 +56,7 @@ JSON, Markdown र HTML — सबै **एउटै स्रोतबाट** 
 
 ## लाइसेन्स
 
-डेटा: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — स्रोत:
+पाठ र डेटा: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — स्रोत:
 *official.tokyo.jp (DroR Corporation)*। कोड:
 [MIT, GitHub मा खुला](https://github.com/dror-jp/official.tokyo.jp)।
 डेटाको संरचना जानाजान टोकियो-विशेष बनाइएको छैन — अरू सहरका लागि यो प्रणाली

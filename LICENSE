@@ -13,10 +13,10 @@ The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
 
 Note: this MIT license covers the code (templates, styles, scripts).
-The ward dataset (data/wards.yaml and the generated /api/wards.json) is
-licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/),
-attribution "official.tokyo.jp (DroR Corporation)". Site text content is
-(c) DroR Corporation.
+The text and data (content/, data/, i18n/, static/llms.txt, the generated
+/api/*.json, /llms-full.txt and Markdown mirrors) are licensed under CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/), attribution
+"official.tokyo.jp (DroR Corporation)".
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,

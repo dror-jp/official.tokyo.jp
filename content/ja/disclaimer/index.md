@@ -28,11 +28,12 @@ last_verified: "2026-07-10"
 まとめサイト・アフィリエイトサイト・広告サイトには リンクしません。
 すべてのリンクは、のせる前に 人間が確認します。確認できなかったものは のせません。
 
-## データについて
+## 文章とデータの 使い方 {#reuse}
 
-このサイトの区データ（[/api/wards.json](/api/wards.json)）は、
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)で だれでも使えます。
-出典: *official.tokyo.jp (DroR Corporation)*
+このサイトの 文章とデータは、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)で だれでも使えます。
+役所・学校（がっこう）・支援団体（しえんだんたい）のみなさんは、コピーして、印刷（いんさつ）して、書きかえて 使えます。許可（きょか）は いりません。
+使うときは「出典（しゅってん）: official.tokyo.jp (DroR Corporation) CC BY 4.0」と 書いてください。書きかえたときは、そのことも 書いてください。
+リンク先の 役所のページは、CC BY 4.0 では ありません。
 
 ## プライバシー {#privacy}
 
