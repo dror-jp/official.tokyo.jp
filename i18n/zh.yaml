@@ -119,6 +119,8 @@ navMoneyTax:
   other: "金钱与税务"
 navWards:
   other: "您的区"
+privacyLink:
+  other: "隐私"
 operatorNote:
   other: "一家独立公司，与任何政府机构无关。无广告。我们统计页面浏览量，不使用 Cookie。"
 

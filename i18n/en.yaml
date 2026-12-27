@@ -116,6 +116,8 @@ navMoneyTax:
   other: "Money & tax"
 navWards:
   other: "Your ward"
+privacyLink:
+  other: "Privacy"
 operatorNote:
   other: "an independent company, not affiliated with any government body. No ads. We count page views without cookies."
 aiTranslated:
