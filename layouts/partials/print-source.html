@@ -3,6 +3,6 @@
 <div class="print-source">
   {{ with images.QR .page.Permalink (dict "level" "medium" "scale" 4 "targetDir" "qr") }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="">{{ end }}
   <p>official.tokyo.jp (DroR Corporation) — {{ .page.Title }}<br>{{ .page.Permalink }}<br>
-  {{ i18n "lastVerified" }}: {{ .verified }} / CC BY 4.0<br>
+  {{ with .verified }}{{ i18n "lastVerified" }}: {{ . }} / {{ end }}CC BY 4.0<br>
   {{ i18n "footNotGov" }} {{ i18n "printNote" }}</p>
 </div>

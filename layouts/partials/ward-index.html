@@ -1,0 +1,10 @@
+{{- /* All verified wards as one index. Usage: {{ partial "ward-index.html" (dict "current" "shinjuku") }} */ -}}
+{{ $current := .current }}
+{{ $isJa := in (slice "ja" "zh") site.Language.Lang }}
+<ul class="ward-index">
+  {{ range $slug, $data := hugo.Data.wards }}
+    {{ if and (ne $slug $current) $data.last_verified }}
+      <li><a href="{{ printf "/wards/%s/" $slug | relLangURL }}">{{ if $isJa }}{{ $data.name_local }}{{ else }}{{ $data.name_en }} <span class="ja" lang="ja">{{ $data.name_local }}</span>{{ end }}</a></li>
+    {{ end }}
+  {{ end }}
+</ul>

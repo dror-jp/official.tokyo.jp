@@ -1,49 +1,50 @@
 {{ define "main" }}
-<div class="container">
-  <section class="hero">
-    <p class="declaration">{{ i18n "notGovernment" }}</p>
-    <h1>{{ i18n "whatDoYouNeed" }}</h1>
-    <p class="tagline">{{ i18n "heroTagline" }}</p>
-  </section>
-  <div class="card-grid">
-    {{ range .Params.scenes }}
-      {{ if .soon }}
-        <div class="scene-card soon{{ if .alert }} alert-card{{ end }}">
-          {{ with .icon }}<span class="scene-icon">{{ partial "icon.html" . }}</span>{{ end }}
-          <span class="scene-kicker">{{ .kicker }}</span>
-          <h2>{{ .title }}</h2>
-          <p>{{ .desc }}</p>
-          <span class="badge-soon">{{ i18n "comingSoon" }}</span>
-        </div>
-      {{ else }}
-        <a class="scene-card{{ if .alert }} alert-card{{ end }}" href="{{ .url | relURL }}">
-          {{ with .icon }}<span class="scene-icon">{{ partial "icon.html" . }}</span>{{ end }}
-          <span class="scene-kicker">{{ .kicker }}</span>
-          <h2>{{ .title }}</h2>
-          <p>{{ .desc }}</p>
-        </a>
-      {{ end }}
+<section class="page-top hero">
+  <div class="container hero-grid">
+    <div>
+      <h1>{{ i18n "whatDoYouNeed" }}</h1>
+      <p class="tagline">{{ i18n "heroTagline" }}</p>
+    </div>
+    {{ range where .Params.scenes "alert" true }}
+    <a class="alert-panel" href="{{ .url | relURL }}">
+      {{ with .icon }}<span class="scene-icon">{{ partial "icon.html" . }}</span>{{ end }}
+      <span class="scene-kicker">{{ .kicker }}</span>
+      <h2>{{ .title }}</h2>
+      <p>{{ .desc }}</p>
+    </a>
     {{ end }}
   </div>
-  <section class="block">
-    <h2 style="margin-top:28px">{{ i18n "pickYourWard" }}</h2>
-    <ul class="ward-chips">
-      {{ $isJa := in (slice "ja" "zh") site.Language.Lang }}
-      {{ range $slug, $data := hugo.Data.wards }}
-        {{ if $data.last_verified }}
-          <li><a href="{{ printf "/wards/%s/" $slug | relLangURL }}">{{ if $isJa }}{{ $data.name_local }}{{ else }}{{ $data.name_en }} <span class="ja">{{ $data.name_local }}</span>{{ end }}</a></li>
-        {{ end }}
-      {{ end }}
-    </ul>
-    <p class="small muted" style="margin-top:10px">{{ i18n "wardsCoverage" }}</p>
+</section>
+<div class="container">
+  <div class="scene-list">
+    {{ range .Params.scenes }}{{ if not .alert }}
+      <a class="scene-row" href="{{ .url | relURL }}">
+        {{ with .icon }}<span class="scene-icon">{{ partial "icon.html" . }}</span>{{ end }}
+        <div>
+          <span class="scene-kicker">{{ .kicker }}</span>
+          <h2>{{ .title }}</h2>
+          <p>{{ .desc }}</p>
+          {{ if .soon }}<span class="badge-soon">{{ i18n "comingSoon" }}</span>{{ end }}
+        </div>
+      </a>
+    {{ end }}{{ end }}
+  </div>
+  <section class="block" id="wards">
+    <h2>{{ i18n "pickYourWard" }}</h2>
+    <div>
+      {{ partial "ward-index.html" (dict "current" "") }}
+      <p class="small muted">{{ i18n "wardsCoverage" }}</p>
+    </div>
   </section>
+  <div class="content-body">{{ .Content }}</div>
   {{ if eq site.Language.Lang "ja" }}
   <aside class="staff-band">
     <h2>自治体・学校・支援団体の方へ</h2>
-    <p>掲載している文章とデータは、許可の申請なしで、印刷・配布・書き換えができます。確認の手順と出典の書き方をまとめました。</p>
-    <p><a href="{{ "/ja/jichitai/" | relURL }}">自治体・学校・支援団体の方へのご案内</a></p>
+    <div>
+      <p>掲載している文章とデータは、許可の申請なしで、印刷・配布・書き換えができます。確認の手順と出典の書き方をまとめました。</p>
+      <p><a href="{{ "/ja/jichitai/" | relURL }}">自治体・学校・支援団体の方へのご案内</a></p>
+    </div>
   </aside>
   {{ end }}
-  {{ .Content }}
 </div>
 {{ end }}

@@ -15,9 +15,10 @@
 
   function apply() {
     var ward = sel.value;
-    if (ward) {
-      try { localStorage.setItem(KEY, ward); } catch (e) { /* ignore */ }
-    }
+    try {
+      if (ward) localStorage.setItem(KEY, ward);
+      else localStorage.removeItem(KEY);
+    } catch (e) { /* ignore */ }
     var blocks = document.querySelectorAll("[data-ward]");
     var matched = false;
     blocks.forEach(function (el) {
