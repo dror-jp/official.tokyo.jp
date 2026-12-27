@@ -2,7 +2,7 @@
 <div class="page-top"><div class="container">
   <p class="crumb"><a href="{{ "/" | relLangURL }}">{{ i18n "backToHome" }}</a> /</p>
   <div class="page-head">
-    <h1>{{ .Title }}{{ with .Params.ja_term }} <span class="ja-term" lang="ja">{{ . }}</span>{{ end }}</h1>
+    <h1>{{ .Title }}{{ with .Params.ja_term }} {{ partial "ja-term.html" . }}{{ end }}</h1>
     {{ with .Params.summary }}<p class="summary">{{ . }}</p>{{ end }}
   </div>
 </div></div>
@@ -12,13 +12,13 @@
   <div class="card-grid">
     {{ range .Pages }}
       <a class="scene-card" href="{{ .RelPermalink }}">
-        <h2>{{ .Title }}{{ with .Params.ja_term }} <span class="ja-term" lang="ja">{{ . }}</span>{{ end }}</h2>
+        <h2>{{ .Title }}{{ with .Params.ja_term }} {{ partial "ja-term.html" . }}{{ end }}</h2>
         <p>{{ .Params.summary }}</p>
       </a>
     {{ end }}
     {{ range .Params.planned }}
       <div class="scene-card soon">
-        <h2>{{ .title }}{{ with .ja_term }} <span class="ja-term" lang="ja">{{ . }}</span>{{ end }}</h2>
+        <h2>{{ .title }}{{ with .ja_term }} {{ partial "ja-term.html" . }}{{ end }}</h2>
         <p>{{ .desc }}</p>
         <span class="badge-soon">{{ i18n "comingSoon" }}</span>
       </div>

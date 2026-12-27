@@ -4,7 +4,7 @@
 <div class="page-top"><div class="container">
   <p class="crumb"><a href="{{ "/" | relLangURL }}">{{ i18n "backToHome" }}</a> / <a href="{{ "/wards/" | relLangURL }}">{{ i18n "yourWard" }}</a> /</p>
   <div class="page-head">
-    <h1>{{ if $isJa }}{{ $w.name_local }} <span class="ja-term">{{ $w.name_en }}</span>{{ else }}{{ $w.name_en }} <span class="ja-term">{{ $w.name_local }}</span>{{ end }}</h1>
+    <h1>{{ if $isJa }}{{ $w.name_local }} {{ partial "ja-term.html" $w.name_en }}{{ else }}{{ $w.name_en }} {{ partial "ja-term.html" $w.name_local }}{{ end }}</h1>
     {{ partial "verified.html" $w.last_verified }}
   </div>
 </div></div>
@@ -75,7 +75,7 @@
     <div class="card-grid">
       {{ range . }}
         <a class="scene-card" href="{{ .RelPermalink }}">
-          <h3>{{ .Title }}{{ with .Params.ja_term }} <span class="ja-term" lang="ja">{{ . }}</span>{{ end }}</h3>
+          <h3>{{ .Title }}{{ with .Params.ja_term }} {{ partial "ja-term.html" . }}{{ end }}</h3>
           <p>{{ .Params.summary }}</p>
         </a>
       {{ end }}

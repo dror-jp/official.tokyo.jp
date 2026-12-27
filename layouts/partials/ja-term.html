@@ -1,0 +1,4 @@
+{{- /* The other name shown beside a title: Japanese on most pages, English on some Japanese and Chinese ones.
+     Usage: {{ with .Params.ja_term }} {{ partial "ja-term.html" . }}{{ end }} */ -}}
+<span class="ja-term" lang="{{ if findRE `[ぁ-んァ-ヶ一-龯]` . 1 }}ja{{ else }}en{{ end }}">{{ . }}</span>
+{{- /**/ -}}
