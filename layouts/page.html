@@ -38,5 +38,6 @@
     </div>
   </section>
   {{ end }}
+  {{ if .Params.numbers }}{{ partial "print-source.html" (dict "page" . "verified" .Params.last_verified) }}{{ end }}
 </div>
 {{ end }}
