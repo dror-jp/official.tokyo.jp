@@ -48,8 +48,8 @@ This does not cover the official pages we link to.
   can improve the site. When you open a page, and again when you leave it, your browser sends this to Cloudflare, Inc.: the page address and time, the
   page you came from, your browser, operating system and type of device, and technical figures (loading time, page size, memory use, which part of the page was
   slow to appear or respond, and how fast it reacted to a click, tap or key press). As with any connection, Cloudflare
-  also receives your IP address. The statistics also show the country. Cloudflare uses the data to make these statistics for us. Cloudflare says it
-  [does not use cookies, and does not use IP addresses or browser details to single out individuals](https://www.cloudflare.com/web-analytics/), to do this. The site still works if you block this
+  also receives your IP address. The statistics also show the country. Cloudflare uses the data to make these statistics for us, and says that it
+  [does not use cookies, and does not use IP addresses or browser details to single out individuals](https://www.cloudflare.com/web-analytics/) for this. The site still works if you block this
   script. ([日本語の説明](/ja/disclaimer/#privacy))
 - **Your ward choice.** If you pick your ward, the choice is saved only in your own browser (localStorage) so the
   page can show it next time. It is never sent to us.
