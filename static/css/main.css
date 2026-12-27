@@ -97,9 +97,10 @@ h1 .ja-term { font-size: 0.52em; margin-left: 6px; white-space: nowrap; }
   .lang-nav + .ward-picker { margin-left: auto; }
 }
 @media (max-width: 480px) {
-  .site-header > .container { gap: 6px 12px; }
-  .brand { flex: 1 1 120px; }
-  .ward-picker { flex: 0 1 206px; }
+  .site-header > .container { gap: 6px 8px; }
+  .brand { flex: 0 1 120px; }
+  .brand .wordmark { font-size: 18px; }
+  .ward-picker { flex: 1 1 188px; }
   .ward-picker select { width: 100%; padding: 8px 2px 8px 8px; }
   .lang-nav { justify-content: space-between; gap: 0 8px; }
   .lang-switch { font-size: 14px; }
