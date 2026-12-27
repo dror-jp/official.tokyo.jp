@@ -149,7 +149,7 @@
           "description": "Must be a government domain (lg.jp, go.jp, metro.tokyo.lg.jp, city.*.tokyo.jp)."
         },
         "publisher": { "type": "string" },
-        "note": { "type": "string", "description": "What the official page covers." },
+        "note": { "type": "string", "description": "Short note about the link." },
         "lang": { "type": "string", "description": "Language of the target page, e.g. 'en', 'ja'." },
         "last_verified": { "type": "string", "format": "date" }
       }
@@ -160,7 +160,7 @@
       "properties": {
         "number": { "type": "string", "description": "As dialed, e.g. '119', '#7119', '0120-142-142'." },
         "label": { "type": "string" },
-        "note": { "type": "string", "description": "Hours and languages in plain English. If no language is named, the supported languages are not confirmed here." },
+        "note": { "type": "string", "description": "Hours and languages in plain English. If neither this nor `languages` names a language, this record does not list the supported languages." },
         "hours": { "type": "string", "description": "e.g. '24 hours', 'Mon–Fri 10:00–16:00'." },
         "toll_free": { "type": "boolean" },
         "languages": { "type": "array", "items": { "type": "string" } }

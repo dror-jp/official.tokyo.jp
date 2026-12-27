@@ -111,6 +111,7 @@
     {{- range .Params.numbers -}}
       {{- $ph := dict "number" .number "label" .label -}}
       {{- with .note }}{{ $ph = merge $ph (dict "note" .) }}{{ end -}}
+      {{- with .languages }}{{ $ph = merge $ph (dict "languages" .) }}{{ end -}}
       {{- if hasPrefix .number "0120" }}{{ $ph = merge $ph (dict "toll_free" true) }}{{ end -}}
       {{- $phones = $phones | append $ph -}}
     {{- end -}}

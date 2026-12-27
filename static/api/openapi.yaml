@@ -237,7 +237,7 @@ components:
       properties:
         number: { type: string }
         label: { type: string }
-        note: { type: string, description: "Hours and languages. If no language is named, the supported languages are not confirmed here." }
+        note: { type: string, description: "Hours and languages. If neither this nor languages names a language, this record does not list the supported languages." }
         hours: { type: string }
         toll_free: { type: boolean }
         languages:
