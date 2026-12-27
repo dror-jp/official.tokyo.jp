@@ -156,6 +156,25 @@ components:
         steps:
           type: array
           items: { $ref: "#/components/schemas/Step" }
+        what_to_bring:
+          type: array
+          items: { $ref: "#/components/schemas/BringItem" }
+        where_detail: { type: string }
+        counter_phrase:
+          type: object
+          description: Japanese sentence to show at the counter, with its English meaning
+          properties:
+            ja: { type: string }
+            en: { type: string }
+        faq:
+          type: array
+          items:
+            type: object
+            required: [question, answer]
+            properties:
+              question: { type: string }
+              answer: { type: string }
+        notes_md: { type: string, description: "Extra guidance shown on the guide page, in Markdown" }
         official_links:
           type: array
           items: { $ref: "#/components/schemas/OfficialLink" }
@@ -194,12 +213,21 @@ components:
         detail: { type: string }
         detail_url: { type: string, format: uri }
 
+    BringItem:
+      type: object
+      required: [item]
+      properties:
+        item: { type: string }
+        condition: { type: string }
+
     OfficialLink:
       type: object
       required: [label, url, last_verified]
       properties:
         label: { type: string }
         url: { type: string, format: uri, description: "Government domain only (lg.jp / go.jp / city.*.tokyo.jp)" }
+        publisher: { type: string }
+        note: { type: string }
         lang: { type: string }
         last_verified: { type: string, format: date }
 
@@ -209,6 +237,7 @@ components:
       properties:
         number: { type: string }
         label: { type: string }
+        note: { type: string, description: "Hours and languages. If neither this nor languages names a language, this record does not list the supported languages." }
         hours: { type: string }
         toll_free: { type: boolean }
         languages:

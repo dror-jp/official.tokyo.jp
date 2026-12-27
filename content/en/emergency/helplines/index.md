@@ -8,6 +8,8 @@ numbers:
     tel: "0120142142"
     label: "Tokyo Multilingual Consultation Navi"
     note: "Toll-free. Mon–Fri 10:00–16:00 (closed national holidays and Dec 29–Jan 3). About 15 languages."
+    # Machine-readable only (JSON/MCP). Same list as chiyoda.foreign_desk in data/wards.yaml, which is this service.
+    languages: ["Easy Japanese", "English", "Chinese", "Korean", "Portuguese", "Spanish", "Thai", "Russian", "Tagalog", "Vietnamese", "Hindi", "Nepali", "French", "Indonesian"]
 official_links:
   - label: "Tokyo Multilingual Consultation Navi (TMC Navi)"
     url: "https://tabunka.tokyo-tsunagari.or.jp/english/soudan/navi.html"
