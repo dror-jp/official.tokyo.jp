@@ -19,7 +19,7 @@ last_verified: "2026-07-13"
 - [/api/meta.json](/api/meta.json) — データの新しさの確認用
 - [OpenAPI](/api/openapi.yaml) · [JSONスキーマ](/api/procedures.schema.json)
 
-すべてのデータに「人間が確認した日付（last_verified）」が ついています。
+手続き・区・緊急のデータには「人間が確認した日付（last_verified）」が ついています。
 
 ## Markdown版と llms.txt
 

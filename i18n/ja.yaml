@@ -30,7 +30,7 @@ comingSoon:
 inYourWard:
   other: "あなたの区では"
 noWardSelected:
-  other: "上で 区を えらぶと、あなたの区の 窓口（まどぐち）だけ 表示されます。"
+  other: "上で あなたの区を えらんでください。下の リストから 開くことも できます。"
 officialSite:
   other: "区の 公式サイト（英語）"
 foreignDesk:
@@ -125,3 +125,21 @@ openData:
 easyJapaneseLink: "やさしい日本語の 案内 (yasashii.org)"
 footLicense:
   other: "文章とデータは CC BY 4.0 です。出典: official.tokyo.jp (DroR Corporation)"
+skipToContent:
+  other: "本文（ほんぶん）へ"
+officialPage:
+  other: "役所のページ"
+overviewPage:
+  other: "くわしいページ"
+moreCount:
+  other: "ほかに ことばが {{ . }}こ"
+wardsCoverage:
+  other: "23区 ぜんぶ あります。区のページに、確認した日付が 書いてあります。"
+metaTagline:
+  other: "役所の 正しいページに、いちばん早く。"
+metaDescription:
+  other: "東京に住む 外国人のために、生活の手続きを やさしい日本語で 案内します。ここは 役所のサイトでは ありません。役所の 本物のページに 案内します。"
+forOrganizations:
+  other: "自治体・学校・支援団体の方へ"
+printNote:
+  other: "手続きは 変わることが あります。役所のページと ちがうときは、役所のページが 正しいです。"

@@ -31,7 +31,7 @@ comingSoon:
 inYourWard:
   other: "Trong quận của bạn"
 noWardSelected:
-  other: "Chọn quận của bạn ở trên để xem thông tin quầy tư vấn tại địa phương."
+  other: "Hãy chọn quận của bạn ở trên, hoặc mở quận đó trong danh sách bên dưới."
 officialSite:
   other: "Trang web tiếng Anh chính thức"
 foreignDesk:
@@ -127,3 +127,21 @@ openData:
 easyJapaneseLink: "Hướng dẫn tiếng Nhật đơn giản (yasashii.org)"
 footLicense:
   other: "Nội dung và dữ liệu: CC BY 4.0 — ghi công: official.tokyo.jp (DroR Corporation)."
+skipToContent:
+  other: "Chuyển đến nội dung chính"
+officialPage:
+  other: "Trang chính thức"
+overviewPage:
+  other: "Trang tổng quan"
+moreCount:
+  other: "+{{ . }} ngôn ngữ khác"
+wardsCoverage:
+  other: "Có đủ thông tin của cả 23 quận. Trang của mỗi quận đều ghi ngày kiểm tra gần nhất."
+metaTagline:
+  other: "Tìm trang chính thức — nhanh chóng."
+metaDescription:
+  other: "Hướng dẫn độc lập về các thủ tục sinh hoạt tại Tokyo dành cho cư dân nước ngoài, có liên kết đến các trang chính thức. Đây không phải là trang web của chính phủ."
+forOrganizations:
+  other: "Dành cho chính quyền địa phương, trường học và nhóm hỗ trợ (tiếng Nhật)"
+printNote:
+  other: "Thủ tục có thể thay đổi. Nếu trang chính thức nói khác, trang chính thức là đúng."

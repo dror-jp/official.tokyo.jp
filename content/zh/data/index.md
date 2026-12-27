@@ -20,7 +20,7 @@ translated: "2026-11-10"
 - [/api/meta.json](/api/meta.json) — 数据新鲜度检查
 - [OpenAPI](/api/openapi.yaml) · [JSON Schema](/api/procedures.schema.json)
 
-每条数据都带有「人工核实日期（last_verified）」。
+手续、区和紧急联络的数据带有「人工核实日期（last_verified）」。
 
 ## Markdown版与 llms.txt
 

@@ -21,7 +21,7 @@ Không cần xác thực, không giới hạn tốc độ, hỗ trợ CORS.
 - [/api/meta.json](/api/meta.json) — kiểm tra độ mới của dữ liệu
 - [OpenAPI](/api/openapi.yaml) · [JSON Schema](/api/procedures.schema.json)
 
-Mỗi bản ghi đều có ngày kiểm chứng (`last_verified`).
+Bản ghi về thủ tục, quận và khẩn cấp có ngày kiểm chứng (`last_verified`).
 
 ## Bản Markdown & llms.txt
 

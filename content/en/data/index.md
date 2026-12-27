@@ -23,7 +23,7 @@ No authentication, no rate limits, CORS enabled. Please cache responses.
 - [/api/meta.json](/api/meta.json) — freshness check (generated date, oldest verification)
 - [OpenAPI spec](/api/openapi.yaml) · [JSON Schema](/api/procedures.schema.json)
 
-Every record carries a `last_verified` date — the date a human opened and checked it.
+Procedure, ward and emergency records carry a `last_verified` date — the date a human opened and checked it.
 
 ## Markdown mirrors & llms.txt
 

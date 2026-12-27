@@ -35,8 +35,15 @@
         {{ end }}
       {{ end }}
     </ul>
-    <p class="small muted" style="margin-top:10px">All 23 wards covered — every link checked by a human on the date shown.</p>
+    <p class="small muted" style="margin-top:10px">{{ i18n "wardsCoverage" }}</p>
   </section>
+  {{ if eq site.Language.Lang "ja" }}
+  <aside class="staff-band">
+    <h2>自治体・学校・支援団体の方へ</h2>
+    <p>掲載している文章とデータは、許可の申請なしで、印刷・配布・書き換えができます。確認の手順と出典の書き方をまとめました。</p>
+    <p><a href="{{ "/ja/jichitai/" | relURL }}">自治体・学校・支援団体の方へのご案内</a></p>
+  </aside>
+  {{ end }}
   {{ .Content }}
 </div>
 {{ end }}

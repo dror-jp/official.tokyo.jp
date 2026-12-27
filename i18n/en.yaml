@@ -31,7 +31,7 @@ comingSoon:
 inYourWard:
   other: "In your ward"
 noWardSelected:
-  other: "Select your ward above to see your local counter."
+  other: "Select your ward above, or open it in the list below."
 officialSite:
   other: "Official English website"
 foreignDesk:
@@ -126,3 +126,21 @@ openData:
 easyJapaneseLink: "Easy Japanese guides (yasashii.org)"
 footLicense:
   other: "Text and data: CC BY 4.0 — attribution: official.tokyo.jp (DroR Corporation)."
+skipToContent:
+  other: "Skip to content"
+officialPage:
+  other: "Official page"
+overviewPage:
+  other: "Overview page"
+moreCount:
+  other: "+{{ . }} more"
+wardsCoverage:
+  other: "All 23 wards are covered. Each ward page shows the date we last checked it."
+metaTagline:
+  other: "Find the official page — fast."
+metaDescription:
+  other: "Independent English guide to official Tokyo life procedures for foreign residents. This is not a government website. We link to official sources."
+forOrganizations:
+  other: "For local governments, schools and support groups (Japanese)"
+printNote:
+  other: "Procedures can change. If an official page differs, the official page is correct."

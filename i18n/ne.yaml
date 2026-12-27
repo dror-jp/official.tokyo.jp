@@ -31,7 +31,7 @@ comingSoon:
 inYourWard:
   other: "तपाईंको वडामा"
 noWardSelected:
-  other: "आफ्नो स्थानीय काउन्टर हेर्न माथि आफ्नो वडा छान्नुहोस्।"
+  other: "माथि आफ्नो वडा छान्नुहोस्, वा तलको सूचीबाट खोल्नुहोस्।"
 officialSite:
   other: "आधिकारिक अंग्रेजी वेबसाइट"
 foreignDesk:
@@ -127,3 +127,21 @@ openData:
 easyJapaneseLink: "सरल जापानी गाइड (yasashii.org)"
 footLicense:
   other: "पाठ र डेटा: CC BY 4.0 — श्रेय: official.tokyo.jp (DroR Corporation)।"
+skipToContent:
+  other: "मुख्य सामग्रीमा जानुहोस्"
+officialPage:
+  other: "आधिकारिक पृष्ठ"
+overviewPage:
+  other: "विवरण पृष्ठ"
+moreCount:
+  other: "थप {{ . }} भाषा"
+wardsCoverage:
+  other: "सबै २३ वडाको जानकारी छ। हरेक वडाको पृष्ठमा पछिल्लो पटक जाँचेको मिति देखाइएको छ।"
+metaTagline:
+  other: "आधिकारिक पृष्ठ छिटो फेला पार्नुहोस्।"
+metaDescription:
+  other: "टोकियोमा बस्ने विदेशीहरूका लागि दैनिक जीवनका प्रक्रियाहरूको स्वतन्त्र मार्गदर्शन, आधिकारिक पृष्ठका लिङ्कसहित। यो सरकारी वेबसाइट होइन।"
+forOrganizations:
+  other: "स्थानीय सरकार, विद्यालय र सहयोगी समूहहरूका लागि (जापानी भाषामा)"
+printNote:
+  other: "प्रक्रियाहरू परिवर्तन हुन सक्छन्। आधिकारिक पृष्ठमा फरक लेखिएको भए, आधिकारिक पृष्ठ नै सही हो।"

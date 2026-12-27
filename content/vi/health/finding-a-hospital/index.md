@@ -18,7 +18,7 @@ steps:
     text: "Chính quyền Thủ đô Tokyo công bố danh sách tiếng Anh các bệnh viện tiếp nhận bệnh nhân nước ngoài, sắp xếp theo từng quận. Hãy gọi trước — thông tin có thể thay đổi."
   - title: "Với bệnh viện lớn, hãy tìm chứng nhận JMIP"
     text: "Các bệnh viện được chứng nhận JMIP đã được công nhận về khả năng tiếp nhận bệnh nhân quốc tế, có hệ thống phiên dịch và hỗ trợ đi kèm."
-  - title: "Mang theo thẻ bảo hiểm của bạn"
+  - title: "Mang theo thẻ My Number hoặc giấy xác nhận tư cách"
     text: "Có bảo hiểm y tế, bạn chỉ phải trả 30% chi phí. Hầu hết các phòng khám không cần thư giới thiệu — bạn có thể đến khám trực tiếp."
 where_scope: "none"
 official_links:
@@ -42,7 +42,7 @@ faq:
   - q: "Đây là trường hợp khẩn cấp — tôi phải làm gì ngay bây giờ?"
     a: "Gọi 119 để gọi xe cấp cứu, hoặc #7119 nếu bạn không chắc mình có cần xe cấp cứu không. Xem trang Cấp cứu y tế của chúng tôi."
   - q: "Một lần khám sẽ tốn bao nhiêu tiền?"
-    a: "Với thẻ bảo hiểm y tế, bạn chỉ trả 30% chi phí tại quầy thanh toán."
+    a: "Với thẻ My Number đã đăng ký làm thẻ bảo hiểm, hoặc giấy xác nhận tư cách (資格確認書), bạn chỉ trả 30% chi phí tại quầy thanh toán."
 last_verified: "2026-07-10"
 next:
   - title: "Cấp cứu y tế"

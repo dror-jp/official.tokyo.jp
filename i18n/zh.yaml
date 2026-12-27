@@ -31,7 +31,7 @@ comingSoon:
 inYourWard:
   other: "您所在区的信息"
 noWardSelected:
-  other: "请在上方选择您所在的区，以查看当地办理窗口信息。"
+  other: "请在上方选择您所在的区，或在下方列表中打开。"
 officialSite:
   other: "官方英文网站"
 foreignDesk:
@@ -127,3 +127,21 @@ openData:
 easyJapaneseLink: "简明日语指南 (yasashii.org)"
 footLicense:
   other: "文字和数据：CC BY 4.0 — 署名：official.tokyo.jp (DroR Corporation)。"
+skipToContent:
+  other: "跳到正文"
+officialPage:
+  other: "官方页面"
+overviewPage:
+  other: "概要页面"
+moreCount:
+  other: "另有 {{ . }} 种"
+wardsCoverage:
+  other: "涵盖全部23个区。每个区的页面都标明最近一次核实的日期。"
+metaTagline:
+  other: "快速找到官方页面。"
+metaDescription:
+  other: "面向在东京生活的外国人的独立指南，介绍各项生活手续，并链接到官方页面。本网站不是政府网站。"
+forOrganizations:
+  other: "致地方政府、学校和支援团体（日语）"
+printNote:
+  other: "手续可能发生变化。如与官方页面不一致，以官方页面为准。"

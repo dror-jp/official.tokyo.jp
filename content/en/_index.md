@@ -33,4 +33,4 @@ scenes:
 
 - **We are not the government.** This site is run by an independent company. [About us](/about/).
 - **We don't explain — we point.** Each procedure is 3–5 simple steps, then links to the genuine official pages (lg.jp / go.jp domains).
-- **Every link is checked by a human.** You will see a *Last verified* date on every page and every official link.
+- **Every link is checked by a human.** You will see a *Last verified* date on every procedure and ward page. On procedure pages it is also shown next to each official link.

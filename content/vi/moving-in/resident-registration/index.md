@@ -35,8 +35,8 @@ bring:
     cond: "在留カード — hoặc hộ chiếu, nếu thẻ của bạn sẽ được cấp sau"
   - item: "Giấy tờ chứng minh quan hệ gia đình, kèm bản dịch tiếng Nhật"
     cond: "chỉ khi bạn chuyển đến cùng với người thân trong gia đình"
-  - item: "Thẻ Bảo hiểm Y tế Quốc dân"
-    cond: "chỉ khi bạn đã tham gia bảo hiểm — một số quận, trong đó có Shinjuku, yêu cầu xuất trình"
+  - item: "Giấy xác nhận tư cách Bảo hiểm Y tế Quốc dân (資格確認書)"
+    cond: "chỉ khi bạn vào hộ đã tham gia NHI và chủ hộ thay đổi (quận Shinjuku yêu cầu) — hãy hỏi quận của bạn"
 where_scope: "ward"
 where_intro: "Đến văn phòng quận cho địa chỉ MỚI của bạn. Việc cập nhật địa chỉ trên thẻ zairyū diễn ra tại cùng một quầy, trong cùng một lần đến."
 counter_phrase:

@@ -18,7 +18,7 @@ steps:
     text: "The Tokyo Metropolitan Government publishes an English list of hospitals that accept foreign patients, organized by ward. Call ahead — details change."
   - title: "For larger hospitals, look for JMIP accreditation"
     text: "JMIP-accredited hospitals are certified for accepting international patients, with interpretation and support systems."
-  - title: "Bring your insurance card"
+  - title: "Bring your My Number card or eligibility certificate"
     text: "With health insurance, you pay 30% of the cost. No referral letter is needed for most clinics — you can go directly."
 where_scope: "none"
 official_links:
@@ -42,7 +42,7 @@ faq:
   - q: "It's urgent — what do I do right now?"
     a: "Call 119 for an ambulance, or #7119 if you are not sure you need one. See our Medical emergency page."
   - q: "How much will a visit cost?"
-    a: "With your health insurance card, you pay 30% of the cost at the counter."
+    a: "With your My Number card registered for health insurance, or your eligibility certificate (資格確認書), you pay 30% of the cost at the counter."
 last_verified: "2026-07-10"
 next:
   - title: "Medical emergency"
