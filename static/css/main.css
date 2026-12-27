@@ -74,6 +74,7 @@ h1 .ja-term { font-size: 0.52em; margin-left: 6px; white-space: nowrap; }
 .brand { text-decoration: none; color: var(--ink); line-height: 1.3; }
 .brand .wordmark { font-weight: 700; font-size: 20px; letter-spacing: -0.01em; }
 .brand .wordmark .tld { color: var(--brand); }
+.brand .independent:lang(ja) { word-break: auto-phrase; }
 .brand .independent { display: block; font-size: 14px; color: var(--muted); }
 .lang-nav { display: flex; flex-wrap: wrap; gap: 0 16px; margin-left: auto; }
 .lang-switch {
@@ -354,6 +355,7 @@ pre code { font-size: 1em; }
   h2, h3 { break-after: avoid; }
   .site-header > .container { padding: 0 0 6pt; }
   .site-footer { border-top: 0; padding: 0; margin: 8pt 0 0; background: none; font-size: 9pt; }
+  body:has(.print-source) .site-footer { display: none; } /* the source line already says all of it */
   .site-footer .not-gov { font-size: 10pt; }
   .site-footer .small { font-size: 9pt; }
   .small, .muted, .bring-list .cond, .link-note, .official-links .link-meta, .verified, .facts dt, .spec dt, .counter-card dt, .domain-pill, .phone-card .phone-note, .cp-label { font-size: 9.5pt; }
