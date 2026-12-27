@@ -21,7 +21,7 @@ translated: "2026-11-10"
 - [/api/meta.json](/api/meta.json) — डेटा कति नयाँ छ भनी जाँच्न
 - [OpenAPI](/api/openapi.yaml) · [JSON Schema](/api/procedures.schema.json)
 
-हरेक डेटामा «मानिसले जाँचेको मिति» (`last_verified`) हुन्छ।
+प्रक्रिया, वडा र आपतकालीन डेटामा «मानिसले जाँचेको मिति» (`last_verified`) हुन्छ।
 
 ## Markdown संस्करण र llms.txt
 
