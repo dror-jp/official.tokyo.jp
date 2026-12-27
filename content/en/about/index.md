@@ -46,7 +46,7 @@ in Tokyo go well should not depend on how good you happen to be at searching. If
 way this site is made — verified by a human, dated, open — earns your trust in how we
 work, that is the only return we get. Nothing here is monetized:
 
-- No advertising, no affiliate links, no tracking.
+- No advertising, no affiliate links, no cookies. We count page views ([how](/disclaimer/#privacy)).
 - Our text and data are free for anyone to reuse under CC BY 4.0: [how to reuse](/disclaimer/#reuse), [/api/wards.json](/api/wards.json).
 - The whole site is open source: [github.com/dror-jp/official.tokyo.jp](https://github.com/dror-jp/official.tokyo.jp).
 

@@ -8,7 +8,7 @@ human last verified every link.
 
 > This is not a government website. We link to official sources.
 > Run by [DroR Corporation](https://dror.co.jp) (株式会社DroR) as a
-> public-interest project. No ads, no tracking.
+> public-interest project. No ads, no cookies.
 
 ## For AI agents
 

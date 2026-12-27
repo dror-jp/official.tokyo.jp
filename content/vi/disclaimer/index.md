@@ -49,7 +49,8 @@ Giấy phép này không áp dụng cho các trang chính thức mà chúng tôi
 
 ## Quyền riêng tư {#privacy}
 
-- **Không quảng cáo, không theo dõi.** Trang web này không có quảng cáo, không có mã phân tích hay theo dõi, và không dùng cookie.
+- **Không quảng cáo, không cookie.** Trang web này không có quảng cáo và không dùng cookie.
+- **Đếm lượt xem trang.** Chúng tôi dùng Cloudflare Web Analytics để biết trang nào được đọc và trang tải nhanh thế nào, nhằm cải thiện trang web. Khi bạn mở một trang, trình duyệt của bạn gửi cho Cloudflare, Inc.: địa chỉ trang và thời gian, trang bạn xem trước đó, trình duyệt, hệ điều hành và loại thiết bị, và số liệu kỹ thuật (thời gian tải, dung lượng trang, bộ nhớ đã dùng). Thống kê cũng cho biết quốc gia. Cloudflare dùng dữ liệu này để lập thống kê cho chúng tôi. Cloudflare cho biết họ [không dùng cookie và không xác định từng cá nhân](https://www.cloudflare.com/web-analytics/) khi lập thống kê. Nếu bạn chặn mã này, trang web vẫn dùng được. ([日本語の説明](/ja/disclaimer/#privacy))
 - **Quận bạn chọn.** Khi bạn chọn quận, lựa chọn chỉ được lưu trong trình duyệt của bạn (localStorage) để hiển thị lần sau. Không được gửi cho chúng tôi.
 - **Phân phối.** Trang web được phân phối bởi Cloudflare. Khi gửi trang đến bạn, Cloudflare xử lý thông tin kết nối
   như địa chỉ IP ([chính sách quyền riêng tư của Cloudflare](https://www.cloudflare.com/privacypolicy/)).

@@ -30,7 +30,8 @@ translated: "2026-11-10"
 
 ## 隐私 {#privacy}
 
-- **无广告，无跟踪。** 本网站没有广告，没有分析或跟踪脚本，也不使用 Cookie。
+- **无广告，无 Cookie。** 本网站没有广告，也不使用 Cookie。
+- **统计页面浏览量。** 我们使用 Cloudflare Web Analytics 了解哪些页面有人阅读、页面加载有多快，以便改进网站。打开页面时，您的浏览器会向 Cloudflare, Inc. 发送：页面地址和时间、您从哪个页面过来、浏览器、操作系统和设备类型，以及技术数据（加载时间、页面大小、内存用量）。统计中还会显示国家。Cloudflare 用这些数据为我们制作统计。Cloudflare 说明，统计时[不使用 Cookie，也不识别个人](https://www.cloudflare.com/web-analytics/)。即使您屏蔽此脚本，网站仍可使用。（[日本語の説明](/ja/disclaimer/#privacy)）
 - **您选择的区。** 选择区后，该选择只保存在您自己的浏览器中（localStorage），以便下次显示。不会发送给我们。
 - **网站传送。** 本网站由 Cloudflare 提供传送服务。在传送页面的过程中，Cloudflare 会处理您的 IP 地址等连接信息
   （[Cloudflare 隐私政策](https://www.cloudflare.com/privacypolicy/)）。

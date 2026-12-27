@@ -42,7 +42,7 @@ last_verified: "2026-07-10"
 このサイトの作り方（人間が確認・日付つき・全部公開）を見て 私たちを信頼して
 もらえたら、それが唯一の見返りです。お金は 一切もらいません:
 
-- 広告なし。アフィリエイトなし。トラッキング（追跡）なし。
+- 広告なし。アフィリエイトなし。Cookie（クッキー）なし。ページが 見られた 回数は 数えています（[くわしく](/ja/disclaimer/#privacy)）。
 - 文章とデータは だれでも自由に使えます（CC BY 4.0）: [使い方](/ja/disclaimer/#reuse)、[/api/wards.json](/api/wards.json)
 - サイトの中身は すべて公開しています: [GitHub](https://github.com/dror-jp/official.tokyo.jp)
 

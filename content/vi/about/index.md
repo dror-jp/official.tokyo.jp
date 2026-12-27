@@ -50,7 +50,7 @@ web này được xây dựng — được con người kiểm chứng, có ghi 
 bạn tin tưởng vào cách chúng tôi làm việc, thì đó là điều duy nhất chúng tôi nhận lại.
 Không có gì ở đây được thương mại hóa:
 
-- Không quảng cáo, không liên kết tiếp thị liên kết (affiliate), không theo dõi người dùng.
+- Không quảng cáo, không liên kết tiếp thị liên kết (affiliate), không dùng cookie. Chúng tôi có đếm lượt xem trang ([chi tiết](/vi/disclaimer/#privacy)).
 - Nội dung văn bản và dữ liệu của chúng tôi được cung cấp miễn phí cho bất kỳ ai sử dụng lại theo giấy phép CC BY 4.0:
   [cách sử dụng](/vi/disclaimer/#reuse), [/api/wards.json](/api/wards.json).
 - Toàn bộ trang web là mã nguồn mở:

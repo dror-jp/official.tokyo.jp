@@ -43,7 +43,13 @@ This does not cover the official pages we link to.
 
 ## Privacy {#privacy}
 
-- **No ads, no tracking.** This site has no advertising, no analytics or tracking scripts, and no cookies.
+- **No ads, no cookies.** This site has no advertising and does not use cookies.
+- **Counting page views.** We use Cloudflare Web Analytics to see which pages are read and how fast they load, so that we
+  can improve the site. When you open a page, your browser sends this to Cloudflare, Inc.: the page address and time, the
+  page you came from, your browser, operating system and type of device, and technical figures (loading time, page size, memory use). The
+  statistics also show the country. Cloudflare uses the data to make these statistics for us. It says that it does
+  [not use cookies or identify individuals](https://www.cloudflare.com/web-analytics/) for them. The site still works if you block this
+  script. ([日本語の説明](/ja/disclaimer/#privacy))
 - **Your ward choice.** If you pick your ward, the choice is saved only in your own browser (localStorage) so the
   page can show it next time. It is never sent to us.
 - **Delivery.** The site is served by Cloudflare. As part of delivering pages, Cloudflare processes connection
