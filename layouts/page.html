@@ -5,7 +5,7 @@
     <h1>{{ .Title }}{{ with .Params.ja_term }} <span class="ja-term">{{ . }}</span>{{ end }}</h1>
     {{ with .Params.summary }}<p class="summary">{{ . }}</p>{{ end }}
     {{ with .Params.glance }}
-    <dl class="facts">
+    <dl class="facts facts-rows">
       {{ range . }}<div><dt>{{ .label }}</dt><dd>{{ .value }}</dd></div>{{ end }}
     </dl>
     {{ end }}
