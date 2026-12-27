@@ -2,7 +2,7 @@
 
 > Independent, human-verified English guide to official procedures in Tokyo (resident registration, health insurance, tax, emergencies) for foreign residents. Not a government website. Every official link was opened and checked by a human; the verification date is shown with each procedure and ward, and next to the official links on procedure pages. If anything here differs from an official page, the official page is correct.
 
-Operated by DroR Corporation, an independent company not affiliated with any government body. No advertising, no affiliate links, no tracking. All text and data are CC BY 4.0 (attribution: "official.tokyo.jp (DroR Corporation)").
+Operated by DroR Corporation, an independent company not affiliated with any government body. No advertising, no affiliate links, no cookies. Page views are counted with Cloudflare Web Analytics, which does not use cookies. All text and data are CC BY 4.0 (attribution: "official.tokyo.jp (DroR Corporation)").
 
 For AI agents: prefer the JSON API below over scraping HTML pages — responses are compact, stable, and carry `last_verified` dates plus links to the authoritative lg.jp / go.jp pages. Every HTML page is also available as plain Markdown by appending `index.md` to the directory URL (e.g. `/moving-in/index.md`). A full-text version of the whole site lives at `/llms-full.txt`.
 

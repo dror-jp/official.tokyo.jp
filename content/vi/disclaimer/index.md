@@ -49,7 +49,8 @@ Giấy phép này không áp dụng cho các trang chính thức mà chúng tôi
 
 ## Quyền riêng tư {#privacy}
 
-- **Không quảng cáo, không theo dõi.** Trang web này không có quảng cáo, không có mã phân tích hay theo dõi, và không dùng cookie.
+- **Không quảng cáo, không cookie.** Trang web này không có quảng cáo và không dùng cookie.
+- **Đếm lượt xem trang.** Chúng tôi dùng Cloudflare Web Analytics để biết trang nào được đọc và trang tải nhanh thế nào, nhằm cải thiện trang web. Khi bạn mở một trang và khi bạn rời trang, trình duyệt của bạn gửi cho Cloudflare, Inc.: địa chỉ trang và thời gian, trang bạn xem trước đó, trình duyệt, hệ điều hành và loại thiết bị, và số liệu kỹ thuật (thời gian tải, dung lượng trang, bộ nhớ đã dùng, phần nào của trang hiển thị hoặc phản hồi chậm, và tốc độ phản hồi khi bạn nhấn hoặc gõ phím). Như mọi kết nối, Cloudflare cũng nhận được địa chỉ IP của bạn. Thống kê cũng cho biết quốc gia. Cloudflare dùng dữ liệu này để lập thống kê cho chúng tôi. Cloudflare cho biết họ [không dùng cookie và không dùng địa chỉ IP hay thông tin trình duyệt để nhận ra từng cá nhân](https://www.cloudflare.com/web-analytics/) khi lập thống kê. Nếu bạn chặn mã này, trang web vẫn dùng được. ([日本語の説明](/ja/disclaimer/#privacy))
 - **Quận bạn chọn.** Khi bạn chọn quận, lựa chọn chỉ được lưu trong trình duyệt của bạn (localStorage) để hiển thị lần sau. Không được gửi cho chúng tôi.
 - **Phân phối.** Trang web được phân phối bởi Cloudflare. Khi gửi trang đến bạn, Cloudflare xử lý thông tin kết nối
   như địa chỉ IP ([chính sách quyền riêng tư của Cloudflare](https://www.cloudflare.com/privacypolicy/)).
@@ -61,5 +62,5 @@ Giấy phép này không áp dụng cho các trang chính thức mà chúng tôi
 - **Gói npm.** `npx -y @dror-jp/official-tokyo-mcp` chạy trên máy tính của bạn và chỉ tải các tệp dữ liệu công khai của trang này.
 - **Khi bạn liên hệ.** Email gửi đến [fix@official.tokyo.jp](mailto:fix@official.tokyo.jp) chỉ được dùng để kiểm tra báo cáo
   và trả lời khi có thể. Issue trên GitHub được công khai theo điều khoản của GitHub.
-- Chúng tôi không bán hoặc chia sẻ thông tin cá nhân với bất kỳ ai.
+- Ngoài các dịch vụ Cloudflare nêu trên, chúng tôi không bán hoặc chia sẻ thông tin cá nhân với bất kỳ ai.
 - Đơn vị vận hành: DroR Corporation ([dror.co.jp](https://dror.co.jp)).

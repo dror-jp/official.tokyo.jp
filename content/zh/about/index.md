@@ -32,7 +32,7 @@ translated: "2026-11-10"
 
 **作为公司的坦诚回答。** DroR 的使命是通过*结构（structure）*而不是依靠个人努力，来支持人们发挥潜力。我们通常为各类组织做这件事。本网站把同样的理念应用到一座城市：您在东京最初几个月过得顺不顺利，不应该取决于您有多擅长搜索信息。如果本网站的制作方式——人工核实、标注日期、公开透明——能赢得您对我们工作方式的信任，那就是我们唯一的回报。这里的一切都不用于赚钱：
 
-- 没有广告，没有联盟链接，没有追踪。
+- 没有广告，没有联盟链接，不使用 Cookie。我们会统计页面浏览量（[详情](/zh/disclaimer/#privacy)）。
 - 本站的文字和数据采用 CC BY 4.0 协议，任何人都可以免费使用：[使用方法](/zh/disclaimer/#reuse)、[/api/wards.json](/api/wards.json)。
 - 整个网站是开源的：[github.com/dror-jp/official.tokyo.jp](https://github.com/dror-jp/official.tokyo.jp)。
 

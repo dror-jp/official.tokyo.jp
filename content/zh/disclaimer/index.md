@@ -30,7 +30,8 @@ translated: "2026-11-10"
 
 ## 隐私 {#privacy}
 
-- **无广告，无跟踪。** 本网站没有广告，没有分析或跟踪脚本，也不使用 Cookie。
+- **无广告，无 Cookie。** 本网站没有广告，也不使用 Cookie。
+- **统计页面浏览量。** 我们使用 Cloudflare Web Analytics 了解哪些页面有人阅读、页面加载有多快，以便改进网站。打开页面时以及离开页面时，您的浏览器会向 Cloudflare, Inc. 发送：页面地址和时间、您从哪个页面过来、浏览器、操作系统和设备类型，以及技术数据（加载时间、页面大小、内存用量、页面哪个部分显示或响应较慢、点击或按键后的响应速度）。与任何网络连接一样，Cloudflare 也会收到您的 IP 地址。统计中还会显示国家。Cloudflare 用这些数据为我们制作统计。Cloudflare 说明，统计时[不使用 Cookie，也不会用 IP 地址或浏览器信息来辨别个人](https://www.cloudflare.com/web-analytics/)。即使您屏蔽此脚本，网站仍可使用。（[日本語の説明](/ja/disclaimer/#privacy)）
 - **您选择的区。** 选择区后，该选择只保存在您自己的浏览器中（localStorage），以便下次显示。不会发送给我们。
 - **网站传送。** 本网站由 Cloudflare 提供传送服务。在传送页面的过程中，Cloudflare 会处理您的 IP 地址等连接信息
   （[Cloudflare 隐私政策](https://www.cloudflare.com/privacypolicy/)）。
@@ -41,5 +42,5 @@ translated: "2026-11-10"
 - **npm 软件包。** `npx -y @dror-jp/official-tokyo-mcp` 在您自己的电脑上运行，只会下载本网站的公开数据文件。
 - **联系我们时。** 发送到 [fix@official.tokyo.jp](mailto:fix@official.tokyo.jp) 的邮件仅用于确认您的报告，并在可能时回复。
   GitHub 上的 issue 按照 GitHub 的条款公开。
-- 我们不会出售个人信息，也不会将其提供给任何人。
+- 除使用上述 Cloudflare 服务外，我们不会出售个人信息，也不会将其提供给任何人。
 - 运营方：DroR株式会社（[dror.co.jp](https://dror.co.jp)）。
