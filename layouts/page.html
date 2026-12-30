@@ -38,6 +38,7 @@
     </div>
   </section>
   {{ end }}
+  {{ partial "easy-japanese.html" . }}
   {{ if .Params.last_verified }}{{ partial "print-source.html" (dict "page" . "verified" .Params.last_verified) }}{{ end }}
 </div>
 {{ end }}

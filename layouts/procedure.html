@@ -124,6 +124,8 @@
 
   {{ with .Content }}<div class="content-body">{{ . }}</div>{{ end }}
 
+  {{ partial "easy-japanese.html" . }}
+
   {{ with $p.next }}
   <section class="block" id="next">
     <h2>{{ i18n "whatsNext" }}</h2>
