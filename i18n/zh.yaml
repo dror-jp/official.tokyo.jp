@@ -127,6 +127,8 @@ operatorNote:
 openData:
   other: "开放数据与API"
 easyJapaneseLink: "简明日语指南 (yasashii.org)"
+easyJapaneseHeading: "简明日语版说明"
+easyJapaneseNote: "来自姊妹网站 yasashii.org，内容适用于日本全国，并非本页的译文。"
 footLicense:
   other: "文字和数据：CC BY 4.0 — 署名：official.tokyo.jp (DroR Corporation)。"
 skipToContent:

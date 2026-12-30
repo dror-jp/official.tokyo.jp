@@ -1,0 +1,12 @@
+{{- /* Links to the same topic in Easy Japanese on yasashii.org. Data: data/easy_japanese.yaml */ -}}
+{{ with index hugo.Data.easy_japanese .Path }}
+<section class="block" id="easy-japanese">
+  <h2>{{ i18n "easyJapaneseHeading" }}</h2>
+  <div>
+    <p class="small muted">{{ i18n "easyJapaneseNote" }}</p>
+    <ul>
+      {{ range . }}<li><a href="https://yasashii.org/bunsho/{{ .id }}/" lang="ja" hreflang="ja" rel="noopener">{{ .title }}</a></li>{{ end }}
+    </ul>
+  </div>
+</section>
+{{ end }}

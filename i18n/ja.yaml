@@ -125,6 +125,8 @@ aiTranslated:
 openData:
   other: "オープンデータとAPI"
 easyJapaneseLink: "やさしい日本語の 案内 (yasashii.org)"
+easyJapaneseHeading: "やさしい日本語の 文書"
+easyJapaneseNote: "姉妹サイト yasashii.org の 文書です。日本全国で 共通の 内容です。"
 footLicense:
   other: "文章とデータは CC BY 4.0 です。出典: official.tokyo.jp (DroR Corporation)"
 skipToContent:

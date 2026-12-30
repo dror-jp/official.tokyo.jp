@@ -1,0 +1,28 @@
+# Pages on the sister site yasashii.org (Easy Japanese, for all of Japan) on the same
+# topic as a page here. Key: page path without the language. These are separate texts,
+# not translations. Shown by layouts/partials/easy-japanese.html.
+"/moving-in/resident-registration":
+  - { id: tennyu-todoke, title: "転入届の 出し方" }
+  - { id: tenshutsu-todoke, title: "転出届の 出し方" }
+  - { id: juminhyo-utsushi, title: "住民票の 写しの 取り方" }
+"/moving-in/my-number":
+  - { id: mainanba-kado, title: "マイナンバーカードの 作り方" }
+"/moving-in/extension-of-period-of-stay":
+  - { id: zairyu-kikan-koshin, title: "在留期間の 更新の しかた" }
+  - { id: zairyu-shikaku-henko, title: "在留資格の 変更の しかた" }
+  - { id: sainyukoku, title: "一時帰国する とき（みなし再入国）" }
+"/health/national-health-insurance":
+  - { id: kokumin-kenko-hoken, title: "国民健康保険の 入り方" }
+  - { id: kogaku-ryoyohi, title: "病院の お金が 高すぎる とき（高額療養費）" }
+"/money-tax/pension":
+  - { id: kokumin-nenkin, title: "国民年金の 入り方" }
+"/money-tax/resident-tax":
+  - { id: juminzei, title: "住民税 まちに 払う 税金" }
+"/emergency/medical":
+  - { id: kyukyusha-119, title: "救急車の 呼び方（119番）" }
+"/emergency/disaster":
+  - { id: jishin, title: "地震の とき、どう するか" }
+  - { id: tsunami, title: "津波の とき、どう するか" }
+  - { id: taifu-ooame, title: "台風・大雨の とき" }
+  - { id: hinanjo, title: "避難所の 使い方" }
+  - { id: bosai-sonae, title: "災害の 準備" }

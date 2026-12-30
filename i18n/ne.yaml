@@ -127,6 +127,8 @@ operatorNote:
 openData:
   other: "खुला डेटा र API"
 easyJapaneseLink: "सरल जापानी गाइड (yasashii.org)"
+easyJapaneseHeading: "सरल जापानीमा"
+easyJapaneseNote: "हाम्रो सहयोगी साइट yasashii.org बाट। यो जापानभरका लागि लेखिएको हो, यस पृष्ठको अनुवाद होइन।"
 footLicense:
   other: "पाठ र डेटा: CC BY 4.0 — श्रेय: official.tokyo.jp (DroR Corporation)।"
 skipToContent:

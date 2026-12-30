@@ -122,6 +122,8 @@
   </section>
   {{ end }}
 
+  {{ partial "easy-japanese.html" . }}
+
   {{ with .Content }}<div class="content-body">{{ . }}</div>{{ end }}
 
   {{ with $p.next }}

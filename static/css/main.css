@@ -373,7 +373,7 @@ pre code { font-size: 1em; }
   .steps li { padding-bottom: 10pt; }
   .steps li::before { background: none; color: #000; border: 1.5px solid #000; }
   .steps li, .bring-list li, .counter-card, .spec > div, .official-links a, .phone-card, .counter-phrase { break-inside: avoid; }
-  .counter-card:not([open]), .ward-prompt, .other-wards, .ward-procs, .staff-band, #next { display: none; }
+  .counter-card:not([open]), .ward-prompt, .other-wards, .ward-procs, .staff-band, #next, #easy-japanese { display: none; }
   .official-links a { padding: 6pt 0; }
   .official-links a::after { content: attr(href); display: block; font-size: 8pt; color: #444; word-break: break-all; }
   a { color: #000; }

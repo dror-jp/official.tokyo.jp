@@ -126,6 +126,8 @@ aiTranslated:
 openData:
   other: "Open data & API"
 easyJapaneseLink: "Easy Japanese guides (yasashii.org)"
+easyJapaneseHeading: "In Easy Japanese"
+easyJapaneseNote: "From our sister site yasashii.org. Written for all of Japan. Not a translation of this page."
 footLicense:
   other: "Text and data: CC BY 4.0 — attribution: official.tokyo.jp (DroR Corporation)."
 skipToContent:
