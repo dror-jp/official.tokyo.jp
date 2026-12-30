@@ -122,9 +122,9 @@
   </section>
   {{ end }}
 
-  {{ partial "easy-japanese.html" . }}
-
   {{ with .Content }}<div class="content-body">{{ . }}</div>{{ end }}
+
+  {{ partial "easy-japanese.html" . }}
 
   {{ with $p.next }}
   <section class="block" id="next">

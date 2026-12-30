@@ -1,5 +1,5 @@
-# Pages on the sister site yasashii.org (Easy Japanese, for all of Japan) on the same
-# topic as a page here. Key: page path without the language. These are separate texts,
+# Pages on the sister site yasashii.org (Easy Japanese, for all of Japan) related to
+# a page here. Key: page path without the language. These are separate texts,
 # not translations. Shown by layouts/partials/easy-japanese.html.
 "/moving-in/resident-registration":
   - { id: tennyu-todoke, title: "転入届の 出し方" }
